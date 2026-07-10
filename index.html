@@ -109,6 +109,7 @@
         .delay-100 { transition-delay: 100ms; }
         .delay-200 { transition-delay: 200ms; }
         .delay-300 { transition-delay: 300ms; }
+        .delay-400 { transition-delay: 400ms; }
 
         /* Custom Scrollbar */
         ::-webkit-scrollbar {
@@ -165,7 +166,7 @@
             transform: rotate(45deg);
         }
 
-        /* Continuous Marquee Animation (Improvement) */
+        /* Continuous Marquee Animation */
         @keyframes scroll {
             0% { transform: translateX(0); }
             100% { transform: translateX(-50%); }
@@ -202,7 +203,7 @@
             
             <div class="hidden md:flex items-center gap-8 bg-white/5 backdrop-blur-md px-8 py-3 rounded-full border border-white/10">
                 <a href="#services" class="text-sm text-gray-300 hover:text-white transition-colors">Services</a>
-                <a href="#work" class="text-sm text-gray-300 hover:text-white transition-colors">Approach</a>
+                <a href="#work" class="text-sm text-gray-300 hover:text-white transition-colors">Portfolio</a>
                 <a href="#pricing" class="text-sm text-gray-300 hover:text-white transition-colors">Pricing</a>
             </div>
 
@@ -220,7 +221,7 @@
         <!-- Mobile Menu Overlay -->
         <div id="mobile-menu" class="fixed inset-0 bg-dark-bg/95 backdrop-blur-xl flex-col items-center justify-center gap-8 hidden z-40">
             <a href="#services" class="mobile-link text-2xl font-medium text-white">Services</a>
-            <a href="#work" class="mobile-link text-2xl font-medium text-white">Approach</a>
+            <a href="#work" class="mobile-link text-2xl font-medium text-white">Portfolio</a>
             <a href="#pricing" class="mobile-link text-2xl font-medium text-white">Pricing</a>
             <a href="#contact" class="mobile-link px-8 py-3 mt-4 text-lg font-medium text-white bg-brand-600 rounded-full">Start Project</a>
         </div>
@@ -454,153 +455,306 @@
             </div>
         </section>
 
-        <!-- Massive Typography Services Section -->
-        <section id="services" class="py-32 bg-dark-bg relative overflow-hidden border-t border-white/5">
-            <div class="absolute top-1/2 left-0 w-96 h-96 bg-brand-900 rounded-full blur-[120px] opacity-20 -translate-y-1/2 -translate-x-1/2"></div>
+        <!-- Asymmetrical Editorial Services Section -->
+        <section id="services" class="pt-32 pb-0 bg-dark-bg relative border-t border-white/5">
+            <!-- Subtle background glow -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-[600px] bg-brand-900/10 rounded-full blur-[120px] pointer-events-none"></div>
             
-            <div class="max-w-7xl mx-auto px-6 relative z-10">
-                <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 reveal gap-4">
-                    <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Our <span class="font-serif italic font-normal text-brand-500">Expertise</span></h2>
-                    <span class="text-sm text-gray-500 uppercase tracking-widest">Everything You Need to Dominate Your Local Market</span>
+            <div class="max-w-7xl mx-auto px-6 mb-16 reveal relative z-10">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
+                    <div>
+                        <span class="text-brand-500 font-bold tracking-widest uppercase text-xs mb-4 block flex items-center gap-2"><i class="ph-fill ph-target"></i> Our Expertise</span>
+                        <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-none">Digital <span class="font-serif italic font-normal text-brand-400">Dominance.</span></h2>
+                    </div>
+                    <p class="text-gray-400 max-w-sm md:text-right text-sm md:text-base leading-relaxed">Everything you need to capture leads, rank higher, and build absolute trust in your local market.</p>
                 </div>
+            </div>
 
-                <div class="border-t border-white/10 border-b">
-                    <!-- Service 1 -->
-                    <div class="service-row group border-b border-white/10 py-10 md:py-16 flex flex-col md:flex-row justify-between items-start md:items-center cursor-pointer transition-colors hover:bg-white/[0.02] px-4 -mx-4 reveal">
-                        <div class="w-full md:w-1/2">
-                            <h3 class="text-5xl md:text-7xl lg:text-[7rem] font-bold tracking-tighter text-outline group-hover:text-white transition-all duration-500 leading-none mb-4 md:mb-0">
-                                Web Dev
+            <!-- Service Rows Container -->
+            <div class="w-full border-t border-white/10 reveal delay-100 relative z-10 flex flex-col">
+                
+                <!-- Service 01 -->
+                <div class="group border-b border-white/10 transition-colors duration-500 hover:bg-white/[0.02] relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-r from-transparent via-brand-900/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none"></div>
+                    
+                    <div class="max-w-7xl mx-auto px-6 py-12 md:py-20 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+                        
+                        <!-- Left: Massive Typography -->
+                        <div class="lg:col-span-5 flex flex-col justify-center">
+                            <div class="flex items-center gap-4 mb-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                                <span class="text-brand-500 font-mono text-sm tracking-widest block font-bold">01</span>
+                                <div class="h-[1px] w-12 bg-brand-500/50 hidden md:block"></div>
+                            </div>
+                            <h3 class="text-4xl md:text-5xl lg:text-[3.5rem] leading-[1.1] font-bold tracking-tighter text-white transition-all duration-500">
+                                High-Converting<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-gray-400 to-gray-600 group-hover:from-brand-400 group-hover:to-brand-200 transition-all duration-500">Web Design</span>
                             </h3>
                         </div>
-                        <div class="w-full md:w-1/2 flex flex-col md:items-end gap-4 text-left md:text-right mt-6 md:mt-0">
-                            <h4 class="text-xl font-bold text-white">High-Converting Web Design</h4>
-                            <p class="text-sm text-gray-400 font-medium max-w-sm">Custom, mobile-first websites designed exclusively to capture leads and showcase your expertise or services.</p>
-                            <div class="flex flex-wrap gap-2 justify-start md:justify-end mt-2">
-                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Conversion-Optimized UX</span>
-                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Direct WhatsApp Int.</span>
-                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Lightning Fast Loading</span>
-                            </div>
-                        </div>
-                    </div>
 
-                    <!-- Service 2 -->
-                    <div class="service-row group border-b border-white/10 py-10 md:py-16 flex flex-col md:flex-row justify-between items-start md:items-center cursor-pointer transition-colors hover:bg-white/[0.02] px-4 -mx-4 reveal">
-                        <div class="w-full md:w-1/2">
-                            <h3 class="text-5xl md:text-7xl lg:text-[7rem] font-bold tracking-tighter text-outline group-hover:text-brand-500 transition-all duration-500 leading-none mb-4 md:mb-0">
-                                Google<span class="font-light tracking-normal text-3xl md:text-5xl ml-2 md:ml-4 opacity-50 uppercase">Profile</span>
-                            </h3>
-                        </div>
-                        <div class="w-full md:w-1/2 flex flex-col md:items-end gap-4 text-left md:text-right mt-6 md:mt-0">
-                            <h4 class="text-xl font-bold text-white">Google Business Mastery</h4>
-                            <p class="text-sm text-gray-400 font-medium max-w-sm">Rank at the top of local search results when clients in your area search for your specific business solutions.</p>
-                            <div class="flex flex-wrap gap-2 justify-start md:justify-end mt-2">
-                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">GBP Optimization</span>
-                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Keyword & Service Setup</span>
-                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Review Strategy</span>
+                        <!-- Right: Details & Chips -->
+                        <div class="lg:col-span-7 lg:pl-12 lg:border-l border-white/10 flex flex-col justify-center group-hover:border-white/20 transition-colors">
+                            <p class="text-lg md:text-xl text-gray-400 mb-8 leading-relaxed max-w-2xl font-light">
+                                Custom, mobile-first websites designed exclusively to capture leads and showcase your expertise or services.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-3 mb-8">
+                                <span class="px-4 py-2 rounded-full border border-white/10 bg-black/50 backdrop-blur-md text-xs sm:text-sm font-medium text-gray-300 flex items-center gap-2 group-hover:border-brand-500/30 transition-colors"><i class="ph-fill ph-check-circle text-brand-500 text-lg"></i> Conversion-Optimized UX</span>
+                                <span class="px-4 py-2 rounded-full border border-white/10 bg-black/50 backdrop-blur-md text-xs sm:text-sm font-medium text-gray-300 flex items-center gap-2 group-hover:border-brand-500/30 transition-colors"><i class="ph-fill ph-check-circle text-brand-500 text-lg"></i> Direct WhatsApp Integration</span>
+                                <span class="px-4 py-2 rounded-full border border-white/10 bg-black/50 backdrop-blur-md text-xs sm:text-sm font-medium text-gray-300 flex items-center gap-2 group-hover:border-brand-500/30 transition-colors"><i class="ph-fill ph-check-circle text-brand-500 text-lg"></i> Lightning Fast Loading</span>
                             </div>
-                        </div>
-                    </div>
 
-                    <!-- Service 3 -->
-                    <div class="service-row group py-10 md:py-16 flex flex-col md:flex-row justify-between items-start md:items-center cursor-pointer transition-colors hover:bg-white/[0.02] px-4 -mx-4 reveal">
-                        <div class="w-full md:w-1/2">
-                            <h3 class="text-5xl md:text-7xl lg:text-[7rem] font-bold tracking-tighter text-outline group-hover:text-white transition-all duration-500 leading-none mb-4 md:mb-0">
-                                Care Plans
-                            </h3>
-                        </div>
-                        <div class="w-full md:w-1/2 flex flex-col md:items-end gap-4 text-left md:text-right mt-6 md:mt-0">
-                            <h4 class="text-xl font-bold text-white">Ongoing Care & Support</h4>
-                            <p class="text-sm text-gray-400 font-medium max-w-sm">Never worry about your website breaking, getting hacked, or going out of date. We handle the tech; you handle the leads.</p>
-                            <div class="flex flex-wrap gap-2 justify-start md:justify-end mt-2">
-                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Monthly Security Backups</span>
-                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Unlimited Minor Updates</span>
-                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Priority WhatsApp Support</span>
-                            </div>
+                            <a href="#contact" class="flex items-center gap-2 text-sm font-bold text-gray-500 group-hover:text-white transition-colors uppercase tracking-widest cursor-pointer w-max">
+                                Discuss Web Design <i class="ph-bold ph-arrow-right transform group-hover:translate-x-2 transition-transform text-brand-500"></i>
+                            </a>
                         </div>
                     </div>
                 </div>
+
+                <!-- Service 02 (Highlighted inherently) -->
+                <div class="group border-b border-white/10 transition-colors duration-500 hover:bg-white/[0.02] relative overflow-hidden bg-brand-900/[0.02]">
+                    <div class="absolute inset-0 bg-gradient-to-r from-transparent via-brand-900/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none"></div>
+                    
+                    <div class="max-w-7xl mx-auto px-6 py-12 md:py-20 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+                        
+                        <div class="lg:col-span-5 flex flex-col justify-center">
+                            <div class="flex items-center gap-4 mb-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                                <span class="text-brand-500 font-mono text-sm tracking-widest block font-bold">02</span>
+                                <div class="h-[1px] w-12 bg-brand-500/50 hidden md:block"></div>
+                            </div>
+                            <h3 class="text-4xl md:text-5xl lg:text-[3.5rem] leading-[1.1] font-bold tracking-tighter text-white transition-all duration-500">
+                                Google Business<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-gray-400 to-gray-600 group-hover:from-brand-400 group-hover:to-brand-200 transition-all duration-500">Mastery</span>
+                            </h3>
+                        </div>
+
+                        <div class="lg:col-span-7 lg:pl-12 lg:border-l border-white/10 flex flex-col justify-center group-hover:border-white/20 transition-colors">
+                            <p class="text-lg md:text-xl text-gray-400 mb-8 leading-relaxed max-w-2xl font-light">
+                                Rank at the top of local search results when clients in your area search for your specific business solutions.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-3 mb-8">
+                                <span class="px-4 py-2 rounded-full border border-white/10 bg-black/50 backdrop-blur-md text-xs sm:text-sm font-medium text-gray-300 flex items-center gap-2 group-hover:border-brand-500/30 transition-colors"><i class="ph-fill ph-check-circle text-brand-500 text-lg"></i> GBP Profile Optimization</span>
+                                <span class="px-4 py-2 rounded-full border border-white/10 bg-black/50 backdrop-blur-md text-xs sm:text-sm font-medium text-gray-300 flex items-center gap-2 group-hover:border-brand-500/30 transition-colors"><i class="ph-fill ph-check-circle text-brand-500 text-lg"></i> Keyword & Service Setup</span>
+                                <span class="px-4 py-2 rounded-full border border-white/10 bg-black/50 backdrop-blur-md text-xs sm:text-sm font-medium text-gray-300 flex items-center gap-2 group-hover:border-brand-500/30 transition-colors"><i class="ph-fill ph-check-circle text-brand-500 text-lg"></i> Review Generation Strategy</span>
+                            </div>
+
+                            <a href="#contact" class="flex items-center gap-2 text-sm font-bold text-gray-500 group-hover:text-white transition-colors uppercase tracking-widest cursor-pointer w-max">
+                                Boost Local SEO <i class="ph-bold ph-arrow-right transform group-hover:translate-x-2 transition-transform text-brand-500"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 03 -->
+                <div class="group border-b border-white/10 transition-colors duration-500 hover:bg-white/[0.02] relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-r from-transparent via-brand-900/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none"></div>
+                    
+                    <div class="max-w-7xl mx-auto px-6 py-12 md:py-20 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+                        
+                        <div class="lg:col-span-5 flex flex-col justify-center">
+                            <div class="flex items-center gap-4 mb-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                                <span class="text-brand-500 font-mono text-sm tracking-widest block font-bold">03</span>
+                                <div class="h-[1px] w-12 bg-brand-500/50 hidden md:block"></div>
+                            </div>
+                            <h3 class="text-4xl md:text-5xl lg:text-[3.5rem] leading-[1.1] font-bold tracking-tighter text-white transition-all duration-500">
+                                Ongoing Care<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-gray-400 to-gray-600 group-hover:from-brand-400 group-hover:to-brand-200 transition-all duration-500">& Support</span>
+                            </h3>
+                        </div>
+
+                        <div class="lg:col-span-7 lg:pl-12 lg:border-l border-white/10 flex flex-col justify-center group-hover:border-white/20 transition-colors">
+                            <p class="text-lg md:text-xl text-gray-400 mb-8 leading-relaxed max-w-2xl font-light">
+                                Never worry about your website breaking, getting hacked, or going out of date. We handle the tech; you handle the leads.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-3 mb-8">
+                                <span class="px-4 py-2 rounded-full border border-white/10 bg-black/50 backdrop-blur-md text-xs sm:text-sm font-medium text-gray-300 flex items-center gap-2 group-hover:border-brand-500/30 transition-colors"><i class="ph-fill ph-shield-check text-brand-500 text-lg"></i> Monthly Security Backups</span>
+                                <span class="px-4 py-2 rounded-full border border-white/10 bg-black/50 backdrop-blur-md text-xs sm:text-sm font-medium text-gray-300 flex items-center gap-2 group-hover:border-brand-500/30 transition-colors"><i class="ph-fill ph-shield-check text-brand-500 text-lg"></i> Unlimited Minor Updates</span>
+                                <span class="px-4 py-2 rounded-full border border-white/10 bg-black/50 backdrop-blur-md text-xs sm:text-sm font-medium text-gray-300 flex items-center gap-2 group-hover:border-brand-500/30 transition-colors"><i class="ph-fill ph-shield-check text-brand-500 text-lg"></i> Priority WhatsApp Support</span>
+                            </div>
+
+                            <a href="#pricing" class="flex items-center gap-2 text-sm font-bold text-gray-500 group-hover:text-white transition-colors uppercase tracking-widest cursor-pointer w-max">
+                                View Care Plans <i class="ph-bold ph-arrow-right transform group-hover:translate-x-2 transition-transform text-brand-500"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </section>
 
-        <!-- Featured Approach -->
-        <section id="work" class="py-24 bg-dark-bg border-t border-white/5">
+        <!-- Portfolio & Case Studies (Replaces "Focused on Results") -->
+        <section id="work" class="py-24 bg-dark-bg border-t border-white/5 relative z-10">
             <div class="max-w-7xl mx-auto px-6">
-                <div class="flex justify-between items-end mb-16 reveal">
-                    <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Focused on <span class="font-serif italic font-normal text-brand-400">Results</span></h2>
+                <!-- Section Header -->
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 reveal gap-6">
+                    <div>
+                        <span class="text-brand-500 font-bold tracking-widest uppercase text-xs mb-4 block flex items-center gap-2"><i class="ph-fill ph-briefcase"></i> Featured Work</span>
+                        <h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-2">Proven <span class="font-serif italic font-normal text-brand-400">Results.</span></h2>
+                        <p class="text-gray-400 max-w-xl">Explore our recent case studies and portfolio projects across diverse industries.</p>
+                    </div>
                     <a href="#services" class="hidden md:flex items-center gap-2 text-sm text-gray-400 hover:text-white border border-white/20 rounded-full px-4 py-2 transition-colors">
-                        Explore Services <i class="ph ph-arrow-right"></i>
+                        View Services <i class="ph ph-arrow-right"></i>
                     </a>
                 </div>
 
-                <div class="grid md:grid-cols-2 gap-8 md:gap-12">
-                    <!-- Card 1: Real Estate Focus -->
-                    <div class="group cursor-pointer reveal">
-                        <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6">
-                            <div class="absolute inset-0 bg-gradient-to-br from-gray-800 to-black p-8 flex flex-col justify-between transition-transform duration-700 group-hover:scale-105">
-                                <div class="w-full h-8 flex gap-2">
-                                    <div class="w-3 h-3 rounded-full bg-red-500/50"></div>
-                                    <div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
-                                    <div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+                <!-- Portfolio Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
+                    
+                    <!-- Portfolio Item 1: Ravi Dhayal (Large Feature) -->
+                    <a href="https://ravidhayal.com/" target="_blank" rel="noopener noreferrer" class="group cursor-pointer reveal block lg:col-span-3 h-full">
+                        <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6 group-hover:border-brand-500/50 transition-all duration-500 shadow-lg group-hover:shadow-[0_0_40px_rgba(37,99,235,0.15)]">
+                            <!-- Custom Abstract UI Graphic -->
+                            <div class="absolute inset-0 bg-gradient-to-tr from-blue-900/40 to-black p-8 flex flex-col justify-end transition-transform duration-700 group-hover:scale-105">
+                                <div class="flex items-end gap-3 h-1/2 w-full max-w-sm mx-auto opacity-80">
+                                    <div class="w-1/5 bg-brand-600/30 rounded-t-sm h-[20%]"></div>
+                                    <div class="w-1/5 bg-brand-600/50 rounded-t-sm h-[40%]"></div>
+                                    <div class="w-1/5 bg-brand-600/70 rounded-t-sm h-[60%]"></div>
+                                    <div class="w-1/5 bg-brand-500/90 rounded-t-sm h-[80%] relative">
+                                        <div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-white text-black text-[11px] font-bold px-3 py-1.5 rounded-full whitespace-nowrap shadow-xl">Lead Gen</div>
+                                    </div>
+                                    <div class="w-1/5 bg-brand-400 rounded-t-sm h-[100%] shadow-[0_0_20px_rgba(96,165,250,0.5)]"></div>
                                 </div>
-                                <div class="space-y-4">
-                                    <div class="w-1/3 h-4 bg-white/10 rounded"></div>
-                                    <div class="w-3/4 h-12 bg-white/5 rounded-lg border border-white/10"></div>
-                                    <div class="grid grid-cols-2 gap-4">
-                                        <div class="h-24 bg-white/5 rounded-lg border border-white/10"></div>
-                                        <div class="h-24 bg-white/5 rounded-lg border border-white/10"></div>
+                                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-brand-600/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-bold border border-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 scale-90 group-hover:scale-100 shadow-xl">
+                                    View Site
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col h-full">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-2xl font-bold text-white group-hover:text-brand-400 transition-colors">Ravi Dhayal</h3>
+                                <i class="ph-bold ph-arrow-up-right text-brand-500 opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300 text-xl"></i>
+                            </div>
+                            <p class="text-brand-200 text-sm font-medium mb-3">Personal Brand / Business Coach</p>
+                            <div class="mt-2 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-brand-500/10 text-brand-400 text-xs font-bold border border-brand-500/20 w-max">
+                                <i class="ph-bold ph-trend-up"></i> 5× Increase in Qualified Leads
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Item 2: BuildKart (Large Feature) -->
+                    <a href="https://jasunngrowthsolutions.github.io/BuildKart/" target="_blank" rel="noopener noreferrer" class="group cursor-pointer reveal delay-100 block lg:col-span-3 h-full">
+                        <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6 group-hover:border-amber-500/50 transition-all duration-500 shadow-lg group-hover:shadow-[0_0_40px_rgba(245,158,11,0.15)]">
+                            <!-- Custom Abstract UI Graphic -->
+                            <div class="absolute inset-0 bg-gradient-to-br from-amber-900/30 to-black p-8 flex items-center justify-center transition-transform duration-700 group-hover:scale-105">
+                                <div class="w-full max-w-xs bg-black/60 backdrop-blur-md border border-white/10 rounded-2xl p-5 shadow-2xl relative">
+                                     <div class="absolute -top-4 -right-4 bg-amber-500 text-black text-xs font-bold px-3 py-1.5 rounded-full shadow-lg border border-amber-400 animate-pulse-slow">+800 Users</div>
+                                     <div class="flex items-center gap-4 mb-5 pb-5 border-b border-white/10">
+                                         <div class="w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center text-amber-500 text-xl"><i class="ph-fill ph-users"></i></div>
+                                         <div>
+                                             <div class="w-24 h-3 bg-white/20 rounded mb-2"></div>
+                                             <div class="w-16 h-2 bg-white/10 rounded"></div>
+                                         </div>
+                                     </div>
+                                     <div class="space-y-3">
+                                         <div class="w-full h-10 bg-white/5 rounded-lg flex items-center px-4"><div class="w-4 h-4 rounded-full bg-green-500/50 mr-3"></div><div class="w-1/2 h-2 bg-white/10 rounded"></div></div>
+                                         <div class="w-full h-10 bg-white/5 rounded-lg flex items-center px-4"><div class="w-4 h-4 rounded-full bg-green-500/50 mr-3"></div><div class="w-1/3 h-2 bg-white/10 rounded"></div></div>
+                                     </div>
+                                </div>
+                                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-amber-600/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-bold border border-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 scale-90 group-hover:scale-100 shadow-xl z-10">
+                                    View Site
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col h-full">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-2xl font-bold text-white group-hover:text-amber-400 transition-colors">BuildKart</h3>
+                                <i class="ph-bold ph-arrow-up-right text-amber-500 opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300 text-xl"></i>
+                            </div>
+                            <p class="text-amber-200/70 text-sm font-medium mb-3">Building Materials & Construction Supplies</p>
+                            <div class="mt-2 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-amber-500/10 text-amber-400 text-xs font-bold border border-amber-500/20 w-max">
+                                <i class="ph-bold ph-lightning"></i> 800+ Rate-List Joins in 2 Months
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Item 3: Red Groom -->
+                    <a href="http://redgroom.com/" target="_blank" rel="noopener noreferrer" class="group cursor-pointer reveal block lg:col-span-2 h-full">
+                        <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6 group-hover:border-red-500/50 transition-all duration-500 shadow-lg group-hover:shadow-[0_0_30px_rgba(239,68,68,0.1)]">
+                            <div class="absolute inset-0 bg-gradient-to-bl from-red-900/30 to-black p-8 flex items-center justify-center transition-transform duration-700 group-hover:scale-105">
+                                <div class="w-36 h-56 border-[4px] border-gray-800 rounded-3xl bg-zinc-950 p-3 relative shadow-2xl overflow-hidden">
+                                    <div class="w-12 h-3 bg-gray-800 absolute top-0 left-1/2 -translate-x-1/2 rounded-b-lg"></div>
+                                    <div class="mt-5 w-full h-16 bg-red-600/20 rounded-xl mb-3 flex items-center justify-center text-red-500"><i class="ph-fill ph-car-profile text-3xl"></i></div>
+                                    <div class="w-3/4 h-2.5 bg-white/20 rounded mb-2"></div>
+                                    <div class="w-1/2 h-2 bg-white/10 rounded mb-5"></div>
+                                    <div class="w-full h-8 bg-red-600 rounded-lg flex items-center justify-center text-[9px] font-bold text-white tracking-wider">BOOK NOW</div>
+                                </div>
+                                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-red-600/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-bold border border-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 scale-90 group-hover:scale-100 z-10 shadow-xl">
+                                    Visit
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold text-white group-hover:text-red-400 transition-colors">Red Groom</h3>
+                                <i class="ph-bold ph-arrow-up-right text-red-500 opacity-0 group-hover:opacity-100 transform translate-y-1 group-hover:translate-y-0 transition-all duration-300"></i>
+                            </div>
+                            <p class="text-red-200/70 text-xs font-medium mb-3 uppercase tracking-wider">Travel & Car Rental</p>
+                            <p class="text-gray-400 text-sm leading-relaxed line-clamp-3">Premium booking experience with a mobile-first design, trust-focused UI, and streamlined enquiry flow.</p>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Item 4: A.K. Shukla -->
+                    <a href="https://jasunngrowthsolutions.github.io/A.K.-Shukla./" target="_blank" rel="noopener noreferrer" class="group cursor-pointer reveal delay-100 block lg:col-span-2 h-full">
+                        <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6 group-hover:border-slate-400/50 transition-all duration-500 shadow-lg group-hover:shadow-[0_0_30px_rgba(148,163,184,0.1)]">
+                            <div class="absolute inset-0 bg-gradient-to-b from-slate-800/40 to-black p-8 flex items-center justify-center transition-transform duration-700 group-hover:scale-105">
+                                <div class="flex flex-col items-center opacity-80">
+                                    <i class="ph-fill ph-scales text-6xl text-slate-300 mb-4 drop-shadow-[0_0_15px_rgba(203,213,225,0.3)]"></i>
+                                    <div class="w-32 h-1 bg-gradient-to-r from-transparent via-slate-400 to-transparent"></div>
+                                </div>
+                                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-slate-600/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-bold border border-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 scale-90 group-hover:scale-100 z-10 shadow-xl">
+                                    Visit
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold text-white group-hover:text-slate-300 transition-colors">A.K. Shukla</h3>
+                                <i class="ph-bold ph-arrow-up-right text-slate-400 opacity-0 group-hover:opacity-100 transform translate-y-1 group-hover:translate-y-0 transition-all duration-300"></i>
+                            </div>
+                            <p class="text-slate-300/70 text-xs font-medium mb-3 uppercase tracking-wider">Legal Services / Advocate</p>
+                            <p class="text-gray-400 text-sm leading-relaxed line-clamp-3">Professional online presence with credibility-focused design, fully responsive layout, and improved presentation.</p>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Item 5: Zero Funded Hustle -->
+                    <a href="https://www.zerofundedhustle.com/" target="_blank" rel="noopener noreferrer" class="group cursor-pointer reveal delay-200 block lg:col-span-2 h-full">
+                        <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6 group-hover:border-emerald-500/50 transition-all duration-500 shadow-lg group-hover:shadow-[0_0_30px_rgba(16,185,129,0.1)]">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-emerald-900/30 to-black p-8 flex items-center justify-center transition-transform duration-700 group-hover:scale-105">
+                                <div class="flex items-end gap-6 h-32 w-full max-w-[200px] justify-center opacity-90">
+                                    <!-- Candlestick 1 -->
+                                    <div class="relative w-4 flex flex-col items-center justify-end h-[60%]">
+                                        <div class="absolute w-[2px] h-full bg-red-500/50"></div>
+                                        <div class="w-full h-1/2 bg-red-500 z-10 rounded-sm"></div>
+                                    </div>
+                                    <!-- Candlestick 2 -->
+                                    <div class="relative w-4 flex flex-col items-center justify-center h-[80%]">
+                                        <div class="absolute w-[2px] h-full bg-emerald-500/50"></div>
+                                        <div class="w-full h-2/3 bg-emerald-500 z-10 rounded-sm"></div>
+                                    </div>
+                                    <!-- Candlestick 3 -->
+                                    <div class="relative w-4 flex flex-col items-center justify-start h-[100%]">
+                                        <div class="absolute w-[2px] h-full bg-emerald-400/50"></div>
+                                        <div class="w-full h-1/2 bg-emerald-400 z-10 rounded-sm shadow-[0_0_20px_rgba(52,211,153,0.5)]"></div>
                                     </div>
                                 </div>
-                                <div class="absolute bottom-6 right-6 w-24 h-24 bg-brand-600 rounded-full blur-3xl opacity-20 group-hover:opacity-60 transition-opacity"></div>
-                            </div>
-                            
-                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-black/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-medium border border-white/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                                View Focus
+                                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-emerald-600/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-bold border border-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 scale-90 group-hover:scale-100 z-10 shadow-xl">
+                                    Visit
+                                </div>
                             </div>
                         </div>
-                        <div class="flex justify-between items-start">
-                            <div>
-                                <h3 class="text-2xl font-semibold text-brand-400 mb-2">Real Estate Professionals</h3>
-                                <p class="text-gray-400">Brokers, Consultants & Agencies</p>
+                        <div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors">Zero Funded Hustle</h3>
+                                <i class="ph-bold ph-arrow-up-right text-emerald-500 opacity-0 group-hover:opacity-100 transform translate-y-1 group-hover:translate-y-0 transition-all duration-300"></i>
                             </div>
+                            <p class="text-emerald-200/70 text-xs font-medium mb-3 uppercase tracking-wider">Trading Education & Community</p>
+                            <p class="text-gray-400 text-sm leading-relaxed line-clamp-3">Premium learning platform featuring conversion-focused landing pages and strong brand positioning.</p>
                         </div>
-                    </div>
+                    </a>
 
-                    <!-- Card 2: Local Business Focus -->
-                    <div class="group cursor-pointer md:mt-16 reveal delay-200">
-                        <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6">
-                            <div class="absolute inset-0 bg-gradient-to-tr from-[#0f172a] to-[#020617] p-8 flex flex-col justify-between transition-transform duration-700 group-hover:scale-105">
-                               <div class="w-full flex justify-between items-center border-b border-white/10 pb-4">
-                                   <div class="w-24 h-6 bg-white/10 rounded"></div>
-                                   <div class="flex gap-3">
-                                       <div class="w-8 h-8 rounded-full bg-white/10"></div>
-                                       <div class="w-8 h-8 rounded-full bg-white/10"></div>
-                                   </div>
-                               </div>
-                               <div class="flex-1 flex items-center justify-center">
-                                   <div class="w-full max-w-sm h-32 bg-white/5 rounded-xl border border-white/10 p-6 flex flex-col gap-3 backdrop-blur-sm">
-                                        <div class="w-1/2 h-4 bg-white/20 rounded"></div>
-                                        <div class="w-full h-2 bg-white/10 rounded mt-2"></div>
-                                        <div class="w-4/5 h-2 bg-white/10 rounded"></div>
-                                   </div>
-                               </div>
-                            </div>
-
-                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-black/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-medium border border-white/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                                View Focus
-                            </div>
-                        </div>
-                        <div class="flex justify-between items-start">
-                            <div>
-                                <h3 class="text-2xl font-semibold text-white mb-2">Local Service Businesses</h3>
-                                <p class="text-gray-400">Clinics, Consultants & Startups</p>
-                            </div>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Philosophy / Quote Section with Interactive Marquee (Engagement Improvement) -->
+        <!-- Philosophy / Quote Section with Interactive Marquee -->
         <section class="py-24 bg-dark-card border-y border-white/5 relative overflow-hidden">
             <div class="max-w-4xl mx-auto px-6 text-center reveal">
                 <div class="w-20 h-20 mx-auto mb-8 rounded-full border border-white/10 flex items-center justify-center text-brand-500 text-4xl">
@@ -885,7 +1039,7 @@
             </div>
         </section>
 
-        <!-- Pre-FAQ Lead Magnet Banner (Capture Improvement) -->
+        <!-- Pre-FAQ Lead Magnet Banner -->
         <section class="py-12 bg-dark-bg reveal">
             <div class="max-w-5xl mx-auto px-6">
                 <div class="glass-light bg-brand-600 rounded-3xl p-8 md:p-12 shadow-[0_0_40px_rgba(37,99,235,0.2)] relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8">
@@ -1059,10 +1213,9 @@
     <!-- Scrolling Marquee CTA -->
     <section class="py-6 bg-brand-600 text-white border-y border-white/10 w-full relative overflow-hidden shadow-[0_0_40px_rgba(37,99,235,0.15)] z-20">
         <div class="flex overflow-hidden whitespace-nowrap w-full">
-            <!-- Using the existing .animate-scroll class for the seamless loop and pause-on-hover -->
             <div class="flex items-center gap-8 animate-scroll cursor-default w-max">
                 
-                <!-- HALF 1: Original Set -->
+                <!-- HALF 1 -->
                 <div class="flex items-center gap-8 shrink-0">
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
@@ -1070,7 +1223,6 @@
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Generate Inquiries</span> <span class="text-xl opacity-50 text-brand-200">•</span>
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
                 </div>
-                <!-- Extra buffer for ultra-wide monitors -->
                 <div class="flex items-center gap-8 shrink-0">
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
@@ -1079,7 +1231,7 @@
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
                 </div>
                 
-                <!-- HALF 2: Exact Duplicate for Seamless Looping (Replaces Half 1 perfectly at 100% translation) -->
+                <!-- HALF 2 -->
                 <div class="flex items-center gap-8 shrink-0">
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
@@ -1087,7 +1239,6 @@
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Generate Inquiries</span> <span class="text-xl opacity-50 text-brand-200">•</span>
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
                 </div>
-                <!-- Extra buffer for ultra-wide monitors -->
                 <div class="flex items-center gap-8 shrink-0">
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
                     <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
@@ -1113,7 +1264,7 @@
                         Get in touch for a free consultation. We'll analyze your current presence and suggest practical, transparent solutions to build trust and generate inquiries.
                     </p>
                     
-                    <!-- Functional Contact Form Upgrade -->
+                    <!-- Contact Form -->
                     <form id="contact-form" class="flex flex-col gap-4">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <input type="text" id="name" name="name" placeholder="Full Name*" required class="bg-white/5 border border-white/10 rounded-full px-6 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition-colors w-full">
@@ -1129,7 +1280,6 @@
                             Contact Us
                         </button>
 
-                        <!-- Functional State Messages -->
                         <div id="form-success" class="hidden bg-green-500/20 text-green-400 border border-green-500/30 p-3 rounded-xl text-xs font-medium mt-2">
                             Success! We've received your request. We'll be in touch shortly.
                         </div>
@@ -1156,7 +1306,7 @@
                     <h4 class="text-white font-semibold mb-6">Company</h4>
                     <ul class="space-y-4">
                         <li><a href="#" class="text-sm text-gray-400 hover:text-white transition-colors">About JASUNN Growth Solutions</a></li>
-                        <li><a href="#work" class="text-sm text-gray-400 hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="#work" class="text-sm text-gray-400 hover:text-white transition-colors">Our Work</a></li>
                         <li><a href="#pricing" class="text-sm text-gray-400 hover:text-white transition-colors">Pricing</a></li>
                         <li class="flex items-center gap-2 mt-6">
                             <a href="#" class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 transition-colors"><i class="ph-fill ph-instagram-logo"></i></a>
@@ -1246,7 +1396,7 @@
                 revealOnScroll.observe(el);
             });
 
-            // Stats Counter Animation (New Functionality)
+            // Stats Counter Animation
             const counters = document.querySelectorAll('.counter');
             const counterObserverOptions = { threshold: 0.5 };
             
@@ -1334,8 +1484,6 @@
 
                     // Simulate API Call / Validation
                     setTimeout(() => {
-                        // Assuming success for demo purposes. 
-                        // In production, integrate Web3Forms or standard fetch POST here.
                         successMsg.classList.remove('hidden');
                         form.reset();
                         
