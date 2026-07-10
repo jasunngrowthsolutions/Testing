@@ -285,24 +285,44 @@
                     </div>
                 </div>
 
-                <!-- Trust Badges (Row of circles below) -->
-                <div class="flex flex-wrap justify-center gap-4 md:gap-8 mt-12 reveal delay-300">
-                    <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-white/10 glass text-center p-4 hover:border-brand-500/50 transition-colors">
-                        <i class="ph-light ph-device-mobile text-3xl mb-2 text-brand-400"></i>
-                        <p class="text-xs font-medium text-gray-300">Mobile-First<br>Design</p>
-                    </div>
-                    <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-brand-500/30 bg-brand-900/10 text-center p-4 shadow-[0_0_30px_rgba(37,99,235,0.1)] relative">
-                        <div class="absolute -top-2 -right-2 w-4 h-4 bg-brand-500 rounded-full animate-pulse"></div>
-                        <i class="ph-light ph-rocket-launch text-3xl mb-2 text-white"></i>
-                        <p class="text-xs font-medium text-white">Fast 7-10 Day<br>Delivery</p>
-                    </div>
-                    <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-white/10 glass text-center p-4 hover:border-brand-500/50 transition-colors">
-                        <i class="ph-light ph-magnifying-glass text-3xl mb-2 text-brand-400"></i>
-                        <p class="text-xs font-medium text-gray-300">SEO Ready<br>Structure</p>
-                    </div>
-                    <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-white/10 glass text-center p-4 hover:border-brand-500/50 transition-colors hidden sm:flex">
-                        <i class="ph-light ph-shield-check text-3xl mb-2 text-brand-400"></i>
-                        <p class="text-xs font-medium text-gray-300">SSL & Secure<br>Hosting</p>
+                <!-- Upgraded Premium Trust Bar -->
+                <div class="mt-16 reveal delay-300 w-full max-w-5xl mx-auto">
+                    <div class="glass p-3 rounded-3xl lg:rounded-full border border-white/10 grid grid-cols-2 lg:grid-cols-4 gap-2 shadow-2xl relative overflow-hidden">
+                        <!-- Subtle internal glow -->
+                        <div class="absolute inset-0 bg-gradient-to-r from-transparent via-brand-600/10 to-transparent opacity-50 pointer-events-none"></div>
+
+                        <!-- Item 1 -->
+                        <div class="flex items-center gap-3 md:gap-4 p-3 md:p-4 rounded-2xl lg:rounded-full hover:bg-white/5 transition-colors group relative z-10">
+                            <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-brand-400 group-hover:scale-110 transition-transform shrink-0 shadow-sm">
+                                <i class="ph-light ph-device-mobile text-xl md:text-2xl"></i>
+                            </div>
+                            <p class="text-sm font-medium text-gray-200 leading-tight">Mobile-First <span class="block text-[11px] md:text-xs text-gray-400 mt-0.5 uppercase tracking-wider">Design</span></p>
+                        </div>
+
+                        <!-- Item 2 (Highlighted) -->
+                        <div class="flex items-center gap-3 md:gap-4 p-3 md:p-4 rounded-2xl lg:rounded-full bg-brand-900/30 border border-brand-500/40 transition-colors group relative z-10 shadow-[inset_0_0_20px_rgba(37,99,235,0.15)]">
+                            <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-brand-500/20 border border-brand-500/50 flex items-center justify-center text-white shrink-0 relative">
+                                <div class="absolute -top-1 -right-1 w-2.5 h-2.5 md:w-3 md:h-3 bg-brand-400 rounded-full animate-pulse shadow-[0_0_10px_rgba(96,165,250,0.8)]"></div>
+                                <i class="ph-light ph-rocket-launch text-xl md:text-2xl"></i>
+                            </div>
+                            <p class="text-sm font-bold text-white leading-tight">7-10 Day <span class="block text-[11px] md:text-xs text-brand-300 font-medium mt-0.5 uppercase tracking-wider">Fast Delivery</span></p>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="flex items-center gap-3 md:gap-4 p-3 md:p-4 rounded-2xl lg:rounded-full hover:bg-white/5 transition-colors group relative z-10">
+                            <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-brand-400 group-hover:scale-110 transition-transform shrink-0 shadow-sm">
+                                <i class="ph-light ph-magnifying-glass text-xl md:text-2xl"></i>
+                            </div>
+                            <p class="text-sm font-medium text-gray-200 leading-tight">SEO Ready <span class="block text-[11px] md:text-xs text-gray-400 mt-0.5 uppercase tracking-wider">Structure</span></p>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div class="flex items-center gap-3 md:gap-4 p-3 md:p-4 rounded-2xl lg:rounded-full hover:bg-white/5 transition-colors group relative z-10">
+                            <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-brand-400 group-hover:scale-110 transition-transform shrink-0 shadow-sm">
+                                <i class="ph-light ph-shield-check text-xl md:text-2xl"></i>
+                            </div>
+                            <p class="text-sm font-medium text-gray-200 leading-tight">SSL Secure <span class="block text-[11px] md:text-xs text-gray-400 mt-0.5 uppercase tracking-wider">Hosting</span></p>
+                        </div>
                     </div>
                 </div>
 
@@ -335,6 +355,48 @@
                         <span class="counter" data-target="100">0</span>%
                     </div>
                     <p class="text-xs font-bold text-gray-400 uppercase tracking-widest">Satisfaction</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scrolling Marquee Transition -->
+        <section class="py-6 bg-brand-600 text-white border-y border-white/10 w-full relative overflow-hidden shadow-[0_0_40px_rgba(37,99,235,0.15)] z-20">
+            <div class="flex overflow-hidden whitespace-nowrap w-full">
+                <!-- Seamless continuous scrolling loop -->
+                <div class="flex items-center gap-8 animate-scroll cursor-default w-max">
+                    
+                    <!-- HALF 1: Original Set -->
+                    <div class="flex items-center gap-8 shrink-0">
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Digital Presence</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Generate Inquiries</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    </div>
+                    <div class="flex items-center gap-8 shrink-0">
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Digital Presence</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Generate Inquiries</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    </div>
+                    
+                    <!-- HALF 2: Exact Duplicate for Seamless Looping -->
+                    <div class="flex items-center gap-8 shrink-0">
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Digital Presence</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Generate Inquiries</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    </div>
+                    <div class="flex items-center gap-8 shrink-0">
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Digital Presence</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Generate Inquiries</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                        <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    </div>
+                    
                 </div>
             </div>
         </section>
@@ -993,6 +1055,50 @@
             </div>
         </section>
     </main>
+
+    <!-- Scrolling Marquee CTA -->
+    <section class="py-6 bg-brand-600 text-white border-y border-white/10 w-full relative overflow-hidden shadow-[0_0_40px_rgba(37,99,235,0.15)] z-20">
+        <div class="flex overflow-hidden whitespace-nowrap w-full">
+            <!-- Using the existing .animate-scroll class for the seamless loop and pause-on-hover -->
+            <div class="flex items-center gap-8 animate-scroll cursor-default w-max">
+                
+                <!-- HALF 1: Original Set -->
+                <div class="flex items-center gap-8 shrink-0">
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Digital Presence</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Generate Inquiries</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                </div>
+                <!-- Extra buffer for ultra-wide monitors -->
+                <div class="flex items-center gap-8 shrink-0">
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Digital Presence</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Generate Inquiries</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                </div>
+                
+                <!-- HALF 2: Exact Duplicate for Seamless Looping (Replaces Half 1 perfectly at 100% translation) -->
+                <div class="flex items-center gap-8 shrink-0">
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Digital Presence</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Generate Inquiries</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                </div>
+                <!-- Extra buffer for ultra-wide monitors -->
+                <div class="flex items-center gap-8 shrink-0">
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Let's Grow</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Get In Touch</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Digital Presence</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Generate Inquiries</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                    <span class="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Build Trust</span> <span class="text-xl opacity-50 text-brand-200">•</span>
+                </div>
+                
+            </div>
+        </div>
+    </section>
 
     <!-- Footer -->
     <footer id="contact" class="bg-[#020202] pt-24 pb-10 border-t border-white/10 relative overflow-hidden">
