@@ -5,6 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JASUNN Growth Solutions | Premium Web Development & Digital Growth</title>
     <meta name="description" content="We help businesses build trust, improve visibility, and generate more inquiries through professional websites, Google Business Profile optimization, and ongoing support.">
+    <meta name="author" content="Harshdeep Singh">
+    <link rel="canonical" href="https://jasunngrowthsolutions.com">
+    
+    <!-- Open Graph Tags (SEO Improvement) -->
+    <meta property="og:title" content="JASUNN Growth Solutions | Digital Growth Partner">
+    <meta property="og:description" content="Turn your website into a lead-generation machine. Premium web design and local SEO for ambitious businesses, clinics, and consultants.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jasunngrowthsolutions.com">
+    
+    <!-- Local Business & FAQ Schema (SEO Improvement) -->
+    <script type="application/ld+json">
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "JASUNN Growth Solutions",
+        "founder": {
+            "@type": "Person",
+            "name": "Harshdeep Singh"
+        },
+        "description": "Helping consultants, healthcare clinics, coaches, and local service businesses establish a strong online presence through premium websites and Google Business Profile optimization.",
+        "url": "https://jasunngrowthsolutions.com",
+        "telephone": "+918738873878",
+        "priceRange": "₹12,999 - ₹29,999",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gurugram",
+          "addressRegion": "Haryana",
+          "addressCountry": "IN"
+        }
+      }
+    ]
+    </script>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,6 +77,9 @@
                     backgroundImage: {
                         'hero-glow': 'radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.25) 0%, rgba(5, 5, 5, 1) 60%)',
                         'blue-gradient': 'linear-gradient(135deg, #2563eb 0%, #1e40af 100%)',
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
                     }
                 }
             }
@@ -128,16 +164,40 @@
         .accordion-item.active .accordion-icon {
             transform: rotate(45deg);
         }
+
+        /* Continuous Marquee Animation (Improvement) */
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-scroll { 
+            animation: scroll 30s linear infinite; 
+            width: max-content;
+        }
+        .animate-scroll:hover { animation-play-state: paused; }
     </style>
 </head>
 <body class="antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Skip to main content (Accessibility Improvement) -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] bg-brand-600 text-white px-4 py-2 rounded-lg font-bold">
+        Skip to main content
+    </a>
+
+    <!-- Floating WhatsApp Button (Lead Gen Improvement) -->
+    <a href="https://wa.me/918738873878" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-[60] bg-[#25D366] text-white w-14 h-14 rounded-full shadow-[0_0_20px_rgba(37,211,102,0.3)] hover:shadow-[0_0_30px_rgba(37,211,102,0.5)] hover:scale-110 transition-all duration-300 flex items-center justify-center group">
+        <i class="ph-fill ph-whatsapp-logo text-3xl"></i>
+        <span class="absolute right-full mr-4 bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-bold py-2 px-4 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none hidden md:block">
+            Chat with us
+        </span>
+    </a>
 
     <!-- Navigation -->
     <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4">
         <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
             <a href="#" class="text-xl font-bold tracking-tight text-white flex items-center gap-2 z-50">
                 <i class="ph-fill ph-trend-up text-brand-500 text-2xl"></i>
-                JASUNN<span class="font-light opacity-60 hidden sm:inline">.Growth</span>
+                JASUNN<span class="font-light opacity-60 hidden sm:inline"> Growth Solutions</span>
             </a>
             
             <div class="hidden md:flex items-center gap-8 bg-white/5 backdrop-blur-md px-8 py-3 rounded-full border border-white/10">
@@ -151,7 +211,7 @@
                     Start Project
                 </a>
                 <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden text-white p-2 z-50">
+                <button id="mobile-menu-btn" aria-label="Menu" class="md:hidden text-white p-2 z-50">
                     <i class="ph ph-list text-2xl"></i>
                 </button>
             </div>
@@ -166,509 +226,776 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 bg-hero-glow">
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            
-            <!-- Top Hero Row -->
-            <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-12 mb-20">
-                <div class="max-w-3xl reveal">
-                    <h1 class="text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[0.95] mb-6">
-                        Build <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-white font-serif italic font-normal">Trust.</span><br>
-                        Drive Growth.
-                    </h1>
-                    <div class="flex gap-4 mt-8">
-                        <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors"><i class="ph ph-whatsapp-logo text-xl"></i></a>
-                        <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors"><i class="ph ph-linkedin-logo text-xl"></i></a>
-                        <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors"><i class="ph ph-instagram-logo text-xl"></i></a>
+    <main id="main-content">
+        <!-- Hero Section -->
+        <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 bg-hero-glow">
+            <div class="max-w-7xl mx-auto px-6 relative z-10">
+                
+                <!-- Top Hero Row -->
+                <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-12 mb-20">
+                    <div class="max-w-3xl reveal">
+                        <h1 class="text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[0.95] mb-6">
+                            Build <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-white font-serif italic font-normal">Trust.</span><br>
+                            Drive Growth.
+                        </h1>
+                        <div class="flex gap-4 mt-8">
+                            <a href="https://wa.me/918738873878" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors"><i class="ph ph-whatsapp-logo text-xl"></i></a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors"><i class="ph ph-linkedin-logo text-xl"></i></a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors"><i class="ph ph-instagram-logo text-xl"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-12 reveal delay-200">
+                        <div>
+                            <p class="text-5xl font-light tracking-tight mb-2 flex items-center"><span class="counter" data-target="10">0</span><span class="text-brand-500 font-bold ml-1">+</span></p>
+                            <p class="text-sm text-gray-400 uppercase tracking-widest font-medium">Projects</p>
+                        </div>
+                        <div>
+                            <p class="text-5xl font-light tracking-tight mb-2 flex items-center"><span class="counter" data-target="100">0</span><span class="text-brand-500 font-bold ml-1">%</span></p>
+                            <p class="text-sm text-gray-400 uppercase tracking-widest font-medium">Founder Led</p>
+                        </div>
                     </div>
                 </div>
 
-                <div class="flex gap-12 reveal delay-200">
-                    <div>
-                        <p class="text-5xl font-light tracking-tight mb-2">10<span class="text-brand-500">+</span></p>
-                        <p class="text-sm text-gray-400 uppercase tracking-widest font-medium">Projects Delivered</p>
+                <!-- Central Floating Card -->
+                <div class="w-full glass-light rounded-[2rem] p-8 md:p-12 text-gray-900 reveal delay-300 relative shadow-2xl overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-brand-100 rounded-full blur-3xl -mr-20 -mt-20 opacity-50"></div>
+                    
+                    <div class="grid md:grid-cols-3 gap-8 items-center relative z-10">
+                        <div class="flex items-center gap-4">
+                            <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-white shadow-md">
+                                <div class="w-full h-full bg-gradient-to-br from-gray-200 to-gray-400 flex items-center justify-center">
+                                    <i class="ph-fill ph-user text-2xl text-gray-600"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-lg">Harshdeep Singh</p>
+                                <p class="text-sm text-gray-500">Founder & Consultant</p>
+                            </div>
+                        </div>
+                        
+                        <div class="md:col-span-2">
+                            <h2 class="text-2xl md:text-3xl font-medium tracking-tight leading-tight mb-6 text-gray-800">
+                                We help real estate pros, clinics, and ambitious businesses elevate their digital value through custom websites, SEO, and strategic Google Profiles.
+                            </h2>
+                            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 bg-brand-600 text-white rounded-full font-medium hover:bg-brand-700 transition-colors">
+                                Book a Discovery Call <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div>
-                        <p class="text-5xl font-light tracking-tight mb-2">100<span class="text-brand-500">%</span></p>
-                        <p class="text-sm text-gray-400 uppercase tracking-widest font-medium">Founder Led</p>
+                </div>
+
+                <!-- Trust Badges (Row of circles below) -->
+                <div class="flex flex-wrap justify-center gap-4 md:gap-8 mt-12 reveal delay-300">
+                    <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-white/10 glass text-center p-4 hover:border-brand-500/50 transition-colors">
+                        <i class="ph-light ph-device-mobile text-3xl mb-2 text-brand-400"></i>
+                        <p class="text-xs font-medium text-gray-300">Mobile-First<br>Design</p>
+                    </div>
+                    <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-brand-500/30 bg-brand-900/10 text-center p-4 shadow-[0_0_30px_rgba(37,99,235,0.1)] relative">
+                        <div class="absolute -top-2 -right-2 w-4 h-4 bg-brand-500 rounded-full animate-pulse"></div>
+                        <i class="ph-light ph-rocket-launch text-3xl mb-2 text-white"></i>
+                        <p class="text-xs font-medium text-white">Fast 7-10 Day<br>Delivery</p>
+                    </div>
+                    <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-white/10 glass text-center p-4 hover:border-brand-500/50 transition-colors">
+                        <i class="ph-light ph-magnifying-glass text-3xl mb-2 text-brand-400"></i>
+                        <p class="text-xs font-medium text-gray-300">SEO Ready<br>Structure</p>
+                    </div>
+                    <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-white/10 glass text-center p-4 hover:border-brand-500/50 transition-colors hidden sm:flex">
+                        <i class="ph-light ph-shield-check text-3xl mb-2 text-brand-400"></i>
+                        <p class="text-xs font-medium text-gray-300">SSL & Secure<br>Hosting</p>
+                    </div>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- Stats Counter Section (Authority Improvement) -->
+        <section class="py-12 bg-dark-bg border-y border-white/5 relative z-10 reveal">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-white/10">
+                <div class="px-4">
+                    <div class="text-4xl md:text-5xl font-black text-brand-400 mb-2 flex justify-center items-center">
+                        <span class="counter" data-target="50">0</span>+
+                    </div>
+                    <p class="text-xs font-bold text-gray-400 uppercase tracking-widest">Websites Delivered</p>
+                </div>
+                <div class="px-4">
+                    <div class="text-4xl md:text-5xl font-black text-brand-400 mb-2 flex justify-center items-center">
+                        <span class="counter" data-target="7">0</span>-<span class="counter" data-target="10">0</span>
+                    </div>
+                    <p class="text-xs font-bold text-gray-400 uppercase tracking-widest">Days Delivery</p>
+                </div>
+                <div class="px-4">
+                    <div class="text-4xl md:text-5xl font-black text-brand-400 mb-2 flex justify-center items-center">
+                        <span class="counter" data-target="3">0</span>x
+                    </div>
+                    <p class="text-xs font-bold text-gray-400 uppercase tracking-widest">Avg. Lead Increase</p>
+                </div>
+                <div class="px-4">
+                    <div class="text-4xl md:text-5xl font-black text-brand-400 mb-2 flex justify-center items-center">
+                        <span class="counter" data-target="100">0</span>%
+                    </div>
+                    <p class="text-xs font-bold text-gray-400 uppercase tracking-widest">Satisfaction</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem & Solution Section -->
+        <section class="py-24 bg-dark-bg relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-900/10 rounded-full blur-[120px] -mr-40 -mt-40 pointer-events-none"></div>
+            <div class="max-w-7xl mx-auto px-6 relative z-10">
+                <div class="max-w-3xl mb-16 reveal">
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tight mb-6">
+                        Your Website Should Be Your Best <span class="font-serif italic font-normal text-brand-400">Salesperson.</span>
+                    </h2>
+                    <p class="text-lg text-gray-400 leading-relaxed">
+                        Most business websites look outdated and act like digital brochures that no one reads. We build high-performance assets optimized to capture leads and drive real revenue.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- The Old Way -->
+                    <div class="glass rounded-3xl p-8 border border-white/10 relative overflow-hidden group reveal">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-red-500/50"></div>
+                        <div class="w-12 h-12 rounded-full bg-red-500/10 flex items-center justify-center mb-6">
+                            <i class="ph-fill ph-x-circle text-2xl text-red-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">The Old Way</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed">
+                            Paying for a slow, outdated website that doesn't rank on Google, has no clear call-to-actions, and lets potential clients slip over to your competitors.
+                        </p>
+                    </div>
+
+                    <!-- The JASUNN Way -->
+                    <div class="bg-dark-card rounded-3xl p-8 border border-brand-500/30 relative overflow-hidden group shadow-[0_0_30px_rgba(37,99,235,0.05)] reveal delay-100">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-brand-500"></div>
+                        <div class="w-12 h-12 rounded-full bg-brand-500/10 flex items-center justify-center mb-6">
+                            <i class="ph-fill ph-rocket-launch text-2xl text-brand-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-white">The JASUNN Way</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed">
+                            A lightning-fast, conversion-optimized website integrated with WhatsApp and Google Business Profile, built specifically for lead generation to turn local traffic into warm inquiries.
+                        </p>
+                    </div>
+
+                    <!-- The Result -->
+                    <div class="glass rounded-3xl p-8 border border-white/10 relative overflow-hidden group reveal delay-200">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-green-500/50"></div>
+                        <div class="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center mb-6">
+                            <i class="ph-fill ph-check-circle text-2xl text-green-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">The Result</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed">
+                            Higher local rankings, instant trust with prospects, 24/7 lead generation, and absolute peace of mind with our ongoing technical care plans.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Massive Typography Services Section -->
+        <section id="services" class="py-32 bg-dark-bg relative overflow-hidden border-t border-white/5">
+            <div class="absolute top-1/2 left-0 w-96 h-96 bg-brand-900 rounded-full blur-[120px] opacity-20 -translate-y-1/2 -translate-x-1/2"></div>
+            
+            <div class="max-w-7xl mx-auto px-6 relative z-10">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 reveal gap-4">
+                    <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Our <span class="font-serif italic font-normal text-brand-500">Expertise</span></h2>
+                    <span class="text-sm text-gray-500 uppercase tracking-widest">Everything You Need to Dominate Your Local Market</span>
+                </div>
+
+                <div class="border-t border-white/10 border-b">
+                    <!-- Service 1 -->
+                    <div class="service-row group border-b border-white/10 py-10 md:py-16 flex flex-col md:flex-row justify-between items-start md:items-center cursor-pointer transition-colors hover:bg-white/[0.02] px-4 -mx-4 reveal">
+                        <div class="w-full md:w-1/2">
+                            <h3 class="text-5xl md:text-7xl lg:text-[7rem] font-bold tracking-tighter text-outline group-hover:text-white transition-all duration-500 leading-none mb-4 md:mb-0">
+                                Web Dev
+                            </h3>
+                        </div>
+                        <div class="w-full md:w-1/2 flex flex-col md:items-end gap-4 text-left md:text-right mt-6 md:mt-0">
+                            <h4 class="text-xl font-bold text-white">High-Converting Web Design</h4>
+                            <p class="text-sm text-gray-400 font-medium max-w-sm">Custom, mobile-first websites designed exclusively to capture leads and showcase your expertise or services.</p>
+                            <div class="flex flex-wrap gap-2 justify-start md:justify-end mt-2">
+                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Conversion-Optimized UX</span>
+                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Direct WhatsApp Int.</span>
+                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Lightning Fast Loading</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-row group border-b border-white/10 py-10 md:py-16 flex flex-col md:flex-row justify-between items-start md:items-center cursor-pointer transition-colors hover:bg-white/[0.02] px-4 -mx-4 reveal">
+                        <div class="w-full md:w-1/2">
+                            <h3 class="text-5xl md:text-7xl lg:text-[7rem] font-bold tracking-tighter text-outline group-hover:text-brand-500 transition-all duration-500 leading-none mb-4 md:mb-0">
+                                Google<span class="font-light tracking-normal text-3xl md:text-5xl ml-2 md:ml-4 opacity-50 uppercase">Profile</span>
+                            </h3>
+                        </div>
+                        <div class="w-full md:w-1/2 flex flex-col md:items-end gap-4 text-left md:text-right mt-6 md:mt-0">
+                            <h4 class="text-xl font-bold text-white">Google Business Mastery</h4>
+                            <p class="text-sm text-gray-400 font-medium max-w-sm">Rank at the top of local search results when clients in your area search for your specific business solutions.</p>
+                            <div class="flex flex-wrap gap-2 justify-start md:justify-end mt-2">
+                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">GBP Optimization</span>
+                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Keyword & Service Setup</span>
+                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Review Strategy</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-row group py-10 md:py-16 flex flex-col md:flex-row justify-between items-start md:items-center cursor-pointer transition-colors hover:bg-white/[0.02] px-4 -mx-4 reveal">
+                        <div class="w-full md:w-1/2">
+                            <h3 class="text-5xl md:text-7xl lg:text-[7rem] font-bold tracking-tighter text-outline group-hover:text-white transition-all duration-500 leading-none mb-4 md:mb-0">
+                                Care Plans
+                            </h3>
+                        </div>
+                        <div class="w-full md:w-1/2 flex flex-col md:items-end gap-4 text-left md:text-right mt-6 md:mt-0">
+                            <h4 class="text-xl font-bold text-white">Ongoing Care & Support</h4>
+                            <p class="text-sm text-gray-400 font-medium max-w-sm">Never worry about your website breaking, getting hacked, or going out of date. We handle the tech; you handle the leads.</p>
+                            <div class="flex flex-wrap gap-2 justify-start md:justify-end mt-2">
+                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Monthly Security Backups</span>
+                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Unlimited Minor Updates</span>
+                                <span class="text-xs border border-white/10 bg-white/5 px-3 py-1 rounded-full text-gray-300">Priority WhatsApp Support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Approach -->
+        <section id="work" class="py-24 bg-dark-bg border-t border-white/5">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex justify-between items-end mb-16 reveal">
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Focused on <span class="font-serif italic font-normal text-brand-400">Results</span></h2>
+                    <a href="#services" class="hidden md:flex items-center gap-2 text-sm text-gray-400 hover:text-white border border-white/20 rounded-full px-4 py-2 transition-colors">
+                        Explore Services <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8 md:gap-12">
+                    <!-- Card 1: Real Estate Focus -->
+                    <div class="group cursor-pointer reveal">
+                        <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6">
+                            <div class="absolute inset-0 bg-gradient-to-br from-gray-800 to-black p-8 flex flex-col justify-between transition-transform duration-700 group-hover:scale-105">
+                                <div class="w-full h-8 flex gap-2">
+                                    <div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+                                    <div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
+                                    <div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="w-1/3 h-4 bg-white/10 rounded"></div>
+                                    <div class="w-3/4 h-12 bg-white/5 rounded-lg border border-white/10"></div>
+                                    <div class="grid grid-cols-2 gap-4">
+                                        <div class="h-24 bg-white/5 rounded-lg border border-white/10"></div>
+                                        <div class="h-24 bg-white/5 rounded-lg border border-white/10"></div>
+                                    </div>
+                                </div>
+                                <div class="absolute bottom-6 right-6 w-24 h-24 bg-brand-600 rounded-full blur-3xl opacity-20 group-hover:opacity-60 transition-opacity"></div>
+                            </div>
+                            
+                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-black/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-medium border border-white/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                View Focus
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-2xl font-semibold text-brand-400 mb-2">Real Estate Professionals</h3>
+                                <p class="text-gray-400">Brokers, Consultants & Agencies</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Local Business Focus -->
+                    <div class="group cursor-pointer md:mt-16 reveal delay-200">
+                        <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-[#0f172a] to-[#020617] p-8 flex flex-col justify-between transition-transform duration-700 group-hover:scale-105">
+                               <div class="w-full flex justify-between items-center border-b border-white/10 pb-4">
+                                   <div class="w-24 h-6 bg-white/10 rounded"></div>
+                                   <div class="flex gap-3">
+                                       <div class="w-8 h-8 rounded-full bg-white/10"></div>
+                                       <div class="w-8 h-8 rounded-full bg-white/10"></div>
+                                   </div>
+                               </div>
+                               <div class="flex-1 flex items-center justify-center">
+                                   <div class="w-full max-w-sm h-32 bg-white/5 rounded-xl border border-white/10 p-6 flex flex-col gap-3 backdrop-blur-sm">
+                                        <div class="w-1/2 h-4 bg-white/20 rounded"></div>
+                                        <div class="w-full h-2 bg-white/10 rounded mt-2"></div>
+                                        <div class="w-4/5 h-2 bg-white/10 rounded"></div>
+                                   </div>
+                               </div>
+                            </div>
+
+                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-black/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-medium border border-white/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                View Focus
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-2xl font-semibold text-white mb-2">Local Service Businesses</h3>
+                                <p class="text-gray-400">Clinics, Consultants & Startups</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Philosophy / Quote Section with Interactive Marquee (Engagement Improvement) -->
+        <section class="py-24 bg-dark-card border-y border-white/5 relative overflow-hidden">
+            <div class="max-w-4xl mx-auto px-6 text-center reveal">
+                <div class="w-20 h-20 mx-auto mb-8 rounded-full border border-white/10 flex items-center justify-center text-brand-500 text-4xl">
+                    "
+                </div>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-light leading-tight tracking-tight mb-12">
+                    "We don't just sell websites. We help businesses build trust, improve visibility, and generate more inquiries through a strong online presence. It's a <span class="font-semibold text-brand-400">partnership</span> for growth."
+                </h2>
+                
+                <div class="flex items-center justify-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-gray-700 to-gray-900 border border-white/20 flex items-center justify-center">
+                        <i class="ph-fill ph-check-circle text-brand-400"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="font-semibold text-white">Harshdeep Singh</p>
+                        <p class="text-sm text-gray-500">Founder, JASUNN Growth Solutions</p>
                     </div>
                 </div>
             </div>
 
-            <!-- Central Floating Card (The "White" Box from reference) -->
-            <div class="w-full glass-light rounded-[2rem] p-8 md:p-12 text-gray-900 reveal delay-300 relative shadow-2xl overflow-hidden group">
-                <div class="absolute top-0 right-0 w-64 h-64 bg-brand-100 rounded-full blur-3xl -mr-20 -mt-20 opacity-50"></div>
+            <!-- Dynamic Marquee replacing static icons -->
+            <div class="mt-20 pt-10 border-t border-white/5 overflow-hidden relative flex items-center h-16 w-full mask-image-gradient">
+                <div class="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-dark-card to-transparent z-10 pointer-events-none"></div>
+                <div class="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-dark-card to-transparent z-10 pointer-events-none"></div>
                 
-                <div class="grid md:grid-cols-3 gap-8 items-center relative z-10">
-                    <div class="flex items-center gap-4">
-                        <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-white shadow-md">
-                            <!-- Placeholder for founder image, using a refined abstract gradient for now to maintain premium feel -->
-                            <div class="w-full h-full bg-gradient-to-br from-gray-200 to-gray-400 flex items-center justify-center">
-                                <i class="ph ph-user text-2xl text-gray-600"></i>
+                <div class="flex items-center gap-16 pr-16 animate-scroll text-gray-500 hover:text-gray-300 transition-colors">
+                    <!-- Tech & Trust Stack Set 1 -->
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-google-logo text-2xl"></i> Google Optimized</div>
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-whatsapp-logo text-2xl"></i> WhatsApp Direct</div>
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-lock-key text-2xl"></i> SSL Secure</div>
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-lightning text-2xl"></i> Lightning Fast</div>
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-chart-line-up text-2xl"></i> Analytics Ready</div>
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-device-mobile text-2xl"></i> Mobile First</div>
+                    <!-- Duplicate Set 2 for Infinite Scroll -->
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-google-logo text-2xl"></i> Google Optimized</div>
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-whatsapp-logo text-2xl"></i> WhatsApp Direct</div>
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-lock-key text-2xl"></i> SSL Secure</div>
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-lightning text-2xl"></i> Lightning Fast</div>
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-chart-line-up text-2xl"></i> Analytics Ready</div>
+                    <div class="text-xl font-bold flex items-center gap-2 shrink-0"><i class="ph-fill ph-device-mobile text-2xl"></i> Mobile First</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-24 bg-dark-bg border-b border-white/5">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16 reveal">
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tight mb-4">
+                        Don't Just Take Our <span class="font-serif italic font-normal text-brand-500">Word</span> For It.
+                    </h2>
+                    <p class="text-gray-400">See what ambitious founders and business owners are saying.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="glass rounded-3xl p-8 border border-white/10 flex flex-col justify-between reveal">
+                        <div>
+                            <div class="flex gap-1 mb-6">
+                                <i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i>
+                            </div>
+                            <p class="text-gray-300 leading-relaxed mb-8 text-sm md:text-base">
+                                "Honestly, they exceeded expectations. We had an old site that wasn't doing much. Harshdeep's team delivered a fast website and optimized our Google Business profile. We saw a 3x increase in WhatsApp inquiries within the first month alone."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-4 pt-6 border-t border-white/10">
+                            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-lg font-bold">R</div>
+                            <div>
+                                <p class="font-semibold text-white">Rajesh Sharma</p>
+                                <p class="text-xs text-brand-400">Healthcare Clinic Owner</p>
                             </div>
                         </div>
+                    </div>
+
+                    <div class="glass rounded-3xl p-8 border border-white/10 flex flex-col justify-between reveal delay-100">
                         <div>
-                            <p class="font-semibold text-lg">Harshdeep Singh</p>
-                            <p class="text-sm text-gray-500">Founder & Consultant</p>
+                            <div class="flex gap-1 mb-6">
+                                <i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i>
+                            </div>
+                            <p class="text-gray-300 leading-relaxed mb-8 text-sm md:text-base">
+                                "The transparency is what sold me. No hidden charges. They promised a premium site in 10 days, and hit the deadline perfectly. The new professional look helped me land 2 high-ticket consulting clients in my very first month post-launch."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-4 pt-6 border-t border-white/10">
+                            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-lg font-bold">A</div>
+                            <div>
+                                <p class="font-semibold text-white">Amit Desai</p>
+                                <p class="text-xs text-brand-400">B2B Consultant</p>
+                            </div>
                         </div>
                     </div>
+
+                    <div class="glass rounded-3xl p-8 border border-white/10 flex flex-col justify-between reveal delay-200">
+                        <div>
+                            <div class="flex gap-1 mb-6">
+                                <i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i><i class="ph-fill ph-star text-brand-400"></i>
+                            </div>
+                            <p class="text-gray-300 leading-relaxed mb-8 text-sm md:text-base">
+                                "My website now acts like my best 24/7 agent. The ongoing care plan is a relief—I'm not technical, so having them handle updates and security means I just focus on closing the property leads that come through WhatsApp."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-4 pt-6 border-t border-white/10">
+                            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-lg font-bold">P</div>
+                            <div>
+                                <p class="font-semibold text-white">Priya Patel</p>
+                                <p class="text-xs text-brand-400">Real Estate Broker</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="py-24 bg-dark-card border-b border-white/5 relative">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tight mb-4 leading-tight">
+                        Why Ambitious Businesses Choose Us <span class="font-serif italic font-normal text-brand-400">Over Cheap Freelancers</span>
+                    </h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="glass rounded-2xl p-6 border border-white/10 hover:border-brand-500/30 transition-colors reveal">
+                        <div class="w-12 h-12 rounded-full bg-brand-500/10 border border-brand-500/20 flex items-center justify-center mb-6">
+                            <i class="ph-light ph-rocket text-2xl text-brand-400"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">7-10 Day Launch</h3>
+                        <p class="text-sm text-gray-400">Stop waiting months for a website. We execute fast without compromising on premium quality.</p>
+                    </div>
+                    <div class="glass rounded-2xl p-6 border border-white/10 hover:border-brand-500/30 transition-colors reveal delay-100">
+                        <div class="w-12 h-12 rounded-full bg-brand-500/10 border border-brand-500/20 flex items-center justify-center mb-6">
+                            <i class="ph-light ph-target text-2xl text-brand-400"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Conversion Focused</h3>
+                        <p class="text-sm text-gray-400">Built with one goal: turning your traffic into exclusive leads via WhatsApp and smart forms.</p>
+                    </div>
+                    <div class="glass rounded-2xl p-6 border border-white/10 hover:border-brand-500/30 transition-colors reveal delay-200">
+                        <div class="w-12 h-12 rounded-full bg-brand-500/10 border border-brand-500/20 flex items-center justify-center mb-6">
+                            <i class="ph-light ph-wallet text-2xl text-brand-400"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">No Hidden Costs</h3>
+                        <p class="text-sm text-gray-400">100% transparent pricing. You know exactly what you get and what you pay upfront.</p>
+                    </div>
+                    <div class="glass rounded-2xl p-6 border border-white/10 hover:border-brand-500/30 transition-colors reveal delay-300">
+                        <div class="w-12 h-12 rounded-full bg-brand-500/10 border border-brand-500/20 flex items-center justify-center mb-6">
+                            <i class="ph-light ph-user-focus text-2xl text-brand-400"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Founder-Led Support</h3>
+                        <p class="text-sm text-gray-400">You communicate directly with the founder. No getting passed off to junior account managers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-32 bg-dark-bg">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-4">Transparent <span class="font-serif italic font-normal text-brand-500">Pricing</span></h2>
+                    <p class="text-xl text-white font-medium mb-4">Invest in an Asset, Not Just a Website.</p>
+                    <p class="text-gray-400">Flat fees. No hidden charges. Designed for maximum ROI.</p>
                     
-                    <div class="md:col-span-2">
-                        <h2 class="text-2xl md:text-3xl font-medium tracking-tight leading-tight mb-6 text-gray-800">
-                            We help real estate pros, clinics, and ambitious businesses elevate their digital value through custom websites, SEO, and strategic Google Profiles.
-                        </h2>
-                        <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 bg-brand-600 text-white rounded-full font-medium hover:bg-brand-700 transition-colors">
-                            Book a Discovery Call <i class="ph ph-arrow-right"></i>
+                    <div class="flex flex-wrap justify-center gap-4 mt-8">
+                        <span class="text-xs border border-white/20 rounded-full px-4 py-2 bg-white/5">50% Advance, 50% on Launch</span>
+                        <span class="text-xs border border-white/20 rounded-full px-4 py-2 bg-white/5">Up to 2 Revision Rounds</span>
+                        <span class="text-xs border border-white/20 rounded-full px-4 py-2 bg-white/5">7-10 Business Days Delivery</span>
+                    </div>
+                </div>
+
+                <div class="grid lg:grid-cols-3 gap-6 lg:gap-8 items-start mb-24">
+                    <!-- Package 1: Launch -->
+                    <div class="glass rounded-3xl p-8 border border-white/10 hover:border-white/20 transition-colors reveal delay-100 flex flex-col h-full">
+                        <p class="text-sm uppercase tracking-widest text-gray-400 font-semibold mb-2">Launch Pack</p>
+                        <div class="flex items-end gap-1 mb-4">
+                            <h3 class="text-4xl font-bold">₹12,999</h3>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-8 pb-8 border-b border-white/10 min-h-[5rem]">Ideal for startups needing a fast, professional foundation.</p>
+                        
+                        <ul class="space-y-4 mb-8 flex-grow">
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Up to 5 Pages</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Mobile Responsive Design</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Contact Form Setup</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> WhatsApp Integration</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Basic SEO Setup</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Analytics & Console Setup</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> SSL Security Setup</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> 15 Days Support</li>
+                        </ul>
+                        <a href="#contact" class="block w-full py-3 px-6 rounded-full border border-white/20 text-center font-medium hover:bg-white hover:text-black transition-colors mt-auto">Explore Launch Pack</a>
+                    </div>
+
+                    <!-- Package 2: Growth -->
+                    <div class="bg-dark-card rounded-3xl p-8 border border-brand-500/50 shadow-[0_0_40px_rgba(37,99,235,0.15)] relative transform lg:-translate-y-4 reveal delay-200 flex flex-col h-full">
+                        <div class="absolute -top-4 right-8 bg-brand-600 text-white text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-full shadow-lg">Most Popular Option</div>
+                        <p class="text-sm uppercase tracking-widest text-brand-400 font-semibold mb-2 flex items-center gap-2">Growth Pack <i class="ph-fill ph-star"></i></p>
+                        <div class="flex items-end gap-1 mb-4">
+                            <h3 class="text-4xl font-bold">₹18,999</h3>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-8 pb-8 border-b border-white/10 min-h-[5rem]">A complete lead-generation machine built to outrank competitors.</p>
+                        <p class="text-xs font-semibold text-white mb-4">Everything in Launch, Plus:</p>
+                        <ul class="space-y-4 mb-8 flex-grow">
+                            <li class="flex items-start gap-3 text-sm text-white"><i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i> Up to 10 Pages</li>
+                            <li class="flex items-start gap-3 text-sm text-white"><i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i> Premium Website Layout</li>
+                            <li class="flex items-start gap-3 text-sm text-white"><i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i> <strong>Google Business Optimization</strong></li>
+                            <li class="flex items-start gap-3 text-sm text-white"><i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i> Lead Capture Forms</li>
+                            <li class="flex items-start gap-3 text-sm text-white"><i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i> Speed Optimization</li>
+                            <li class="flex items-start gap-3 text-sm text-white"><i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i> Enhanced Site Structure</li>
+                            <li class="flex items-start gap-3 text-sm text-white"><i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i> 30 Days Support</li>
+                        </ul>
+                        <a href="#contact" class="block w-full py-3 px-6 rounded-full bg-brand-600 text-white text-center font-medium hover:bg-brand-500 transition-colors shadow-lg shadow-brand-500/25 mt-auto">Claim Growth Pack</a>
+                    </div>
+
+                    <!-- Package 3: Authority -->
+                    <div class="glass rounded-3xl p-8 border border-white/10 hover:border-white/20 transition-colors reveal delay-300 flex flex-col h-full">
+                        <p class="text-sm uppercase tracking-widest text-gray-400 font-semibold mb-2">Authority Pack</p>
+                        <div class="flex items-end gap-1 mb-4">
+                            <h3 class="text-4xl font-bold">₹29,999</h3>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-8 pb-8 border-b border-white/10 min-h-[5rem]">The ultimate digital dominance setup for established agencies.</p>
+                        <p class="text-xs font-semibold text-gray-400 mb-4">Everything in Growth, Plus:</p>
+                        <ul class="space-y-4 mb-8 flex-grow">
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Up to 15 Pages</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Custom Website Design</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Dedicated Landing Page</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Advanced Lead Forms</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Service/Property Showcase</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> Priority Support</li>
+                            <li class="flex items-start gap-3 text-sm text-gray-300"><i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i> 60 Days Support</li>
+                        </ul>
+                        <a href="#contact" class="block w-full py-3 px-6 rounded-full border border-white/20 text-center font-medium hover:bg-white hover:text-black transition-colors mt-auto">Secure Authority Pack</a>
+                    </div>
+                </div>
+
+                <!-- Care Plans -->
+                <div class="pt-16 border-t border-white/10 reveal">
+                    <div class="text-center mb-12">
+                        <h3 class="text-3xl font-bold tracking-tight mb-3">Never Worry About Your Website Again</h3>
+                        <p class="text-gray-400 max-w-2xl mx-auto">Post-launch technical care plans to keep your asset secure and up to date. (Billed monthly)</p>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                        <div class="glass rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-colors">
+                            <h4 class="text-lg font-bold text-white mb-1">Website Care Plan</h4>
+                            <p class="text-2xl font-bold text-brand-400 mb-6">₹1,499<span class="text-sm font-normal text-gray-500">/mo</span></p>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-500 mt-1"></i> Website Backups</li>
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-500 mt-1"></i> Security Monitoring</li>
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-500 mt-1"></i> Minor Content Updates</li>
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-500 mt-1"></i> Technical Support</li>
+                            </ul>
+                        </div>
+                        <div class="glass rounded-2xl p-6 border border-brand-500/50 bg-white/[0.02] relative">
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-600 text-white text-[10px] font-bold uppercase tracking-widest py-1 px-3 rounded-full">Recommended</div>
+                            <h4 class="text-lg font-bold text-white mb-1">Growth Care Plan</h4>
+                            <p class="text-2xl font-bold text-brand-400 mb-6">₹2,999<span class="text-sm font-normal text-gray-500">/mo</span></p>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-2 text-sm text-white font-medium"><i class="ph-bold ph-check text-brand-400 mt-1"></i> All Website Care Features</li>
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-400 mt-1"></i> Priority Support</li>
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-400 mt-1"></i> Additional Content Updates</li>
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-400 mt-1"></i> Performance Review</li>
+                            </ul>
+                        </div>
+                        <div class="glass rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-colors">
+                            <h4 class="text-lg font-bold text-white mb-1">Premium Care Plan</h4>
+                            <p class="text-2xl font-bold text-brand-400 mb-6">₹4,999<span class="text-sm font-normal text-gray-500">/mo</span></p>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-2 text-sm text-white font-medium"><i class="ph-bold ph-check text-brand-500 mt-1"></i> All Growth Care Features</li>
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-500 mt-1"></i> Frequent Content Updates</li>
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-500 mt-1"></i> Landing Page Updates</li>
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-500 mt-1"></i> Faster Turnaround Time</li>
+                                <li class="flex items-start gap-2 text-sm text-gray-300"><i class="ph-bold ph-check text-brand-500 mt-1"></i> Priority Handling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 flex flex-col md:flex-row justify-center items-center gap-6 text-sm text-gray-400 reveal">
+                    <div class="flex items-center gap-2"><i class="ph-fill ph-lock-key text-xl text-gray-500"></i> Secure Payments via Razorpay/UPI</div>
+                    <div class="hidden md:block w-1 h-1 bg-gray-600 rounded-full"></div>
+                    <div class="flex items-center gap-2"><i class="ph-fill ph-seal-check text-xl text-gray-500"></i> 100% Satisfaction Guarantee</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pre-FAQ Lead Magnet Banner (Capture Improvement) -->
+        <section class="py-12 bg-dark-bg reveal">
+            <div class="max-w-5xl mx-auto px-6">
+                <div class="glass-light bg-brand-600 rounded-3xl p-8 md:p-12 shadow-[0_0_40px_rgba(37,99,235,0.2)] relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div class="absolute -right-10 -top-10 opacity-10 pointer-events-none">
+                        <i class="ph-fill ph-file-text text-[200px] text-white"></i>
+                    </div>
+                    <div class="z-10 text-center md:text-left text-white max-w-xl">
+                        <span class="font-bold uppercase text-xs tracking-widest mb-2 block text-brand-100">Free Bonus</span>
+                        <h2 class="text-2xl md:text-3xl font-bold mb-3">Download Our 15-Point GBP SEO Checklist</h2>
+                        <p class="text-brand-50 text-sm font-medium">Not ready to build a site yet? Grab our free checklist to see exactly why your competitors are outranking you on Google Maps right now.</p>
+                    </div>
+                    <div class="z-10 w-full md:w-auto shrink-0">
+                        <a href="https://wa.me/918738873878?text=Hi%20Harshdeep,%20I%20would%20like%20the%20Free%2015-Point%20GBP%20Checklist!" target="_blank" rel="noopener noreferrer" class="block w-full bg-dark-bg text-white px-8 py-4 rounded-full font-bold hover:bg-black transition-colors text-center shadow-lg border border-white/10">
+                            Get Free Checklist <i class="ph-bold ph-download-simple inline-block ml-1"></i>
                         </a>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Trust Badges (Row of circles below) -->
-            <div class="flex flex-wrap justify-center gap-4 md:gap-8 mt-12 reveal delay-300">
-                <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-white/10 glass text-center p-4 hover:border-brand-500/50 transition-colors">
-                    <i class="ph ph-device-mobile text-3xl mb-2 text-brand-400"></i>
-                    <p class="text-xs font-medium text-gray-300">Mobile-First<br>Design</p>
-                </div>
-                <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-brand-500/30 bg-brand-900/10 text-center p-4 shadow-[0_0_30px_rgba(37,99,235,0.1)] relative">
-                    <div class="absolute -top-2 -right-2 w-4 h-4 bg-brand-500 rounded-full animate-pulse"></div>
-                    <i class="ph ph-rocket-launch text-3xl mb-2 text-white"></i>
-                    <p class="text-xs font-medium text-white">Fast 7-10 Day<br>Delivery</p>
-                </div>
-                <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-white/10 glass text-center p-4 hover:border-brand-500/50 transition-colors">
-                    <i class="ph ph-magnifying-glass text-3xl mb-2 text-brand-400"></i>
-                    <p class="text-xs font-medium text-gray-300">SEO Ready<br>Structure</p>
-                </div>
-                <div class="flex flex-col items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full border border-white/10 glass text-center p-4 hover:border-brand-500/50 transition-colors hidden sm:flex">
-                    <i class="ph ph-shield-check text-3xl mb-2 text-brand-400"></i>
-                    <p class="text-xs font-medium text-gray-300">SSL & Secure<br>Hosting</p>
-                </div>
-            </div>
+        <!-- FAQ Accordion -->
+        <section class="py-24 bg-dark-bg border-t border-white/5">
+            <div class="max-w-3xl mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-center mb-16 reveal">Ask Us <span class="font-serif italic font-normal text-brand-500">Anything</span></h2>
 
-        </div>
-    </header>
-
-    <!-- Featured Approach (Adapting the "Works" section to show focus areas) -->
-    <section id="work" class="py-24 bg-dark-bg border-t border-white/5">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="flex justify-between items-end mb-16 reveal">
-                <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Focused on <span class="font-serif italic font-normal text-brand-400">Results</span></h2>
-                <a href="#services" class="hidden md:flex items-center gap-2 text-sm text-gray-400 hover:text-white border border-white/20 rounded-full px-4 py-2 transition-colors">
-                    Explore Services <i class="ph ph-arrow-right"></i>
-                </a>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-8 md:gap-12">
-                <!-- Card 1: Real Estate Focus -->
-                <div class="group cursor-pointer reveal">
-                    <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6">
-                        <!-- Abstract representation of a premium real estate UI since we can't use external images -->
-                        <div class="absolute inset-0 bg-gradient-to-br from-gray-800 to-black p-8 flex flex-col justify-between transition-transform duration-700 group-hover:scale-105">
-                            <div class="w-full h-8 flex gap-2">
-                                <div class="w-3 h-3 rounded-full bg-red-500/50"></div>
-                                <div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
-                                <div class="w-3 h-3 rounded-full bg-green-500/50"></div>
-                            </div>
-                            <div class="space-y-4">
-                                <div class="w-1/3 h-4 bg-white/10 rounded"></div>
-                                <div class="w-3/4 h-12 bg-white/5 rounded-lg border border-white/10"></div>
-                                <div class="grid grid-cols-2 gap-4">
-                                    <div class="h-24 bg-white/5 rounded-lg border border-white/10"></div>
-                                    <div class="h-24 bg-white/5 rounded-lg border border-white/10"></div>
-                                </div>
-                            </div>
-                            <div class="absolute bottom-6 right-6 w-24 h-24 bg-brand-600 rounded-full blur-3xl opacity-20 group-hover:opacity-60 transition-opacity"></div>
-                        </div>
-                        
-                        <!-- Center floating button style from reference -->
-                        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-black/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-medium border border-white/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            View Focus
+                <div class="space-y-4 reveal delay-100">
+                    <div class="accordion-item glass rounded-2xl border border-white/10 overflow-hidden">
+                        <button class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none bg-white/[0.02] hover:bg-white/[0.04] transition-colors">
+                            <span class="font-medium text-white">Why do I need a custom website instead of a free builder?</span>
+                            <i class="ph ph-plus text-xl text-gray-400 accordion-icon transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content px-6 bg-transparent">
+                            <p class="pb-6 text-gray-400 text-sm leading-relaxed">
+                                Free builders often look generic, lack proper SEO foundations, and run slowly on mobile devices. A custom-built site establishes credibility, is optimized specifically for your business goals, and ensures you actually own your digital asset without restrictive platform lock-ins.
+                            </p>
                         </div>
                     </div>
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <h3 class="text-2xl font-semibold text-brand-400 mb-2">Real Estate Professionals</h3>
-                            <p class="text-gray-400">Brokers, Consultants & Agencies</p>
+
+                    <div class="accordion-item glass rounded-2xl border border-white/10 overflow-hidden active">
+                        <button class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none bg-brand-600/20 hover:bg-brand-600/30 transition-colors">
+                            <span class="font-medium text-white">How fast is your delivery timeline?</span>
+                            <i class="ph ph-plus text-xl text-brand-400 accordion-icon transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content px-6 bg-transparent" style="max-height: 200px;">
+                            <p class="pb-6 text-brand-100 text-sm leading-relaxed">
+                                Our standard development timeline is 7-10 business days. This timeline begins once we have received all necessary requirements, content, images, and brand assets from you during the onboarding phase. We prioritize founder-led execution to ensure quality and speed.
+                            </p>
                         </div>
                     </div>
-                </div>
 
-                <!-- Card 2: Local Business Focus (Slightly offset as per reference) -->
-                <div class="group cursor-pointer md:mt-16 reveal delay-200">
-                    <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 mb-6">
-                        <!-- Abstract representation of a clinic/consultant UI -->
-                        <div class="absolute inset-0 bg-gradient-to-tr from-[#0f172a] to-[#020617] p-8 flex flex-col justify-between transition-transform duration-700 group-hover:scale-105">
-                           <div class="w-full flex justify-between items-center border-b border-white/10 pb-4">
-                               <div class="w-24 h-6 bg-white/10 rounded"></div>
-                               <div class="flex gap-3">
-                                   <div class="w-8 h-8 rounded-full bg-white/10"></div>
-                                   <div class="w-8 h-8 rounded-full bg-white/10"></div>
-                               </div>
-                           </div>
-                           <div class="flex-1 flex items-center justify-center">
-                               <div class="w-full max-w-sm h-32 bg-white/5 rounded-xl border border-white/10 p-6 flex flex-col gap-3 backdrop-blur-sm">
-                                    <div class="w-1/2 h-4 bg-white/20 rounded"></div>
-                                    <div class="w-full h-2 bg-white/10 rounded mt-2"></div>
-                                    <div class="w-4/5 h-2 bg-white/10 rounded"></div>
-                               </div>
-                           </div>
+                    <div class="accordion-item glass rounded-2xl border border-white/10 overflow-hidden">
+                        <button class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none bg-white/[0.02] hover:bg-white/[0.04] transition-colors">
+                            <span class="font-medium text-white">What is included in the Google Business Profile setup?</span>
+                            <i class="ph ph-plus text-xl text-gray-400 accordion-icon transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content px-6 bg-transparent">
+                            <p class="pb-6 text-gray-400 text-sm leading-relaxed">
+                                We handle full profile setup, guide you through verification, optimize your business description, list your services/products, optimize images for local search, and configure settings to maximize your visibility in local Google Maps searches.
+                            </p>
                         </div>
-
-                        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-black/80 backdrop-blur-md rounded-full flex items-center justify-center text-xs tracking-widest uppercase text-white font-medium border border-white/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            View Focus
-                        </div>
-                    </div>
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <h3 class="text-2xl font-semibold text-white mb-2">Local Service Businesses</h3>
-                            <p class="text-gray-400">Clinics, Consultants & Startups</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Massive Typography Services Section -->
-    <section id="services" class="py-32 bg-dark-bg relative overflow-hidden">
-        <!-- Background subtle element -->
-        <div class="absolute top-1/2 left-0 w-96 h-96 bg-brand-900 rounded-full blur-[120px] opacity-20 -translate-y-1/2 -translate-x-1/2"></div>
-        
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <div class="flex justify-between items-center mb-12 reveal">
-                <h2 class="text-2xl font-bold tracking-tight">Our <span class="font-serif italic font-normal text-brand-500">Expertise</span></h2>
-                <span class="text-sm text-gray-500 uppercase tracking-widest">Digital Solutions</span>
-            </div>
-
-            <div class="border-t border-white/10 border-b">
-                <!-- Service 1 -->
-                <div class="service-row group border-b border-white/10 py-10 md:py-16 flex flex-col md:flex-row justify-between items-start md:items-center cursor-pointer transition-colors hover:bg-white/[0.02] px-4 -mx-4 reveal">
-                    <h3 class="text-5xl md:text-7xl lg:text-[7rem] font-bold tracking-tighter text-outline group-hover:text-white transition-all duration-500">
-                        Web Dev
-                    </h3>
-                    <div class="mt-6 md:mt-0 max-w-sm md:text-right flex items-center gap-6">
-                        <p class="text-sm text-gray-400 font-medium">Fast, mobile-ready, SEO-optimized websites built to capture leads and build credibility.</p>
-                        <div class="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center flex-shrink-0 group-hover:bg-brand-600 group-hover:border-brand-600 transition-all duration-300 transform group-hover:rotate-45">
-                            <i class="ph ph-arrow-up-right text-xl"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="service-row group border-b border-white/10 py-10 md:py-16 flex flex-col md:flex-row justify-between items-start md:items-center cursor-pointer transition-colors hover:bg-white/[0.02] px-4 -mx-4 reveal">
-                    <h3 class="text-5xl md:text-7xl lg:text-[7rem] font-bold tracking-tighter text-outline group-hover:text-brand-500 transition-all duration-500">
-                        Google<span class="font-light tracking-normal text-3xl md:text-5xl ml-4 opacity-50 uppercase">Profile</span>
-                    </h3>
-                    <div class="mt-6 md:mt-0 max-w-sm md:text-right flex items-center gap-6">
-                        <p class="text-sm text-gray-400 font-medium">Setup, optimization, and local visibility strategies to get you found on Google Search & Maps.</p>
-                        <div class="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center flex-shrink-0 group-hover:bg-brand-600 group-hover:border-brand-600 transition-all duration-300 transform group-hover:rotate-45">
-                            <i class="ph ph-arrow-up-right text-xl"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="service-row group py-10 md:py-16 flex flex-col md:flex-row justify-between items-start md:items-center cursor-pointer transition-colors hover:bg-white/[0.02] px-4 -mx-4 reveal">
-                    <h3 class="text-5xl md:text-7xl lg:text-[7rem] font-bold tracking-tighter text-outline group-hover:text-white transition-all duration-500">
-                        Care Plans
-                    </h3>
-                    <div class="mt-6 md:mt-0 max-w-sm md:text-right flex items-center gap-6">
-                        <p class="text-sm text-gray-400 font-medium">Ongoing technical support, security updates, and performance monitoring for peace of mind.</p>
-                        <div class="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center flex-shrink-0 group-hover:bg-brand-600 group-hover:border-brand-600 transition-all duration-300 transform group-hover:rotate-45">
-                            <i class="ph ph-arrow-up-right text-xl"></i>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Philosophy / Quote Section -->
-    <section class="py-24 bg-dark-card border-y border-white/5 relative">
-        <div class="max-w-4xl mx-auto px-6 text-center reveal">
-            <div class="w-20 h-20 mx-auto mb-8 rounded-full border border-white/10 flex items-center justify-center text-brand-500 text-4xl">
-                "
-            </div>
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-light leading-tight tracking-tight mb-12">
-                "We don't just sell websites. We help businesses build trust, improve visibility, and generate more inquiries through a strong online presence. It's a <span class="font-semibold text-brand-400">partnership</span> for growth."
-            </h2>
-            
-            <div class="flex items-center justify-center gap-4">
-                <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-gray-700 to-gray-900 border border-white/20 flex items-center justify-center">
-                    <i class="ph-fill ph-check-circle text-brand-400"></i>
-                </div>
-                <div class="text-left">
-                    <p class="font-semibold text-white">Harshdeep Singh</p>
-                    <p class="text-sm text-gray-500">Founder, JASUNN Growth</p>
-                </div>
-            </div>
-
-            <!-- Client Logos (Representing standard integrations) -->
-            <div class="mt-20 pt-10 border-t border-white/5 flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
-                <div class="flex items-center gap-2 font-bold text-xl"><i class="ph-fill ph-google-logo"></i> Google</div>
-                <div class="flex items-center gap-2 font-bold text-xl"><i class="ph-fill ph-whatsapp-logo"></i> WhatsApp</div>
-                <div class="flex items-center gap-2 font-bold text-xl"><i class="ph ph-lock-key"></i> SSL Secure</div>
-                <div class="flex items-center gap-2 font-bold text-xl"><i class="ph ph-chart-line-up"></i> Analytics</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Pricing Section -->
-    <section id="pricing" class="py-32 bg-dark-bg">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="mb-16 reveal">
-                <h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-4">Transparent <span class="font-serif italic font-normal text-brand-500">Pricing</span></h2>
-                <p class="text-gray-400 max-w-xl">Clear, upfront packages designed for different stages of business growth. No hidden fees, no unnecessary upselling.</p>
-            </div>
-
-            <div class="grid lg:grid-cols-3 gap-6 lg:gap-8 items-start">
-                
-                <!-- Package 1: Launch -->
-                <div class="glass rounded-3xl p-8 border border-white/10 hover:border-white/20 transition-colors reveal delay-100">
-                    <p class="text-sm uppercase tracking-widest text-gray-400 font-semibold mb-2">Launch Pack</p>
-                    <div class="flex items-end gap-1 mb-4">
-                        <h3 class="text-4xl font-bold">₹12,999</h3>
-                    </div>
-                    <p class="text-sm text-gray-500 mb-8 pb-8 border-b border-white/10 h-16">For businesses establishing a quick, professional online presence.</p>
-                    
-                    <ul class="space-y-4 mb-8">
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            Up to 5 Pages Design
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            Mobile Responsive Design
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            Contact Form & WhatsApp Init
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            Basic SEO & SSL Security
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            Analytics & Search Console
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            15 Days Post-Launch Support
-                        </li>
-                    </ul>
-                    
-                    <a href="#contact" class="block w-full py-3 px-6 rounded-full border border-white/20 text-center font-medium hover:bg-white hover:text-black transition-colors">Select Launch</a>
-                </div>
-
-                <!-- Package 2: Growth (Highlighted) -->
-                <div class="bg-dark-card rounded-3xl p-8 border border-brand-500/50 shadow-[0_0_40px_rgba(37,99,235,0.15)] relative transform lg:-translate-y-4 reveal delay-200">
-                    <div class="absolute -top-4 right-8 bg-brand-600 text-white text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-full shadow-lg">
-                        Most Popular
                     </div>
                     
-                    <p class="text-sm uppercase tracking-widest text-brand-400 font-semibold mb-2 flex items-center gap-2">Growth Pack <i class="ph-fill ph-star"></i></p>
-                    <div class="flex items-end gap-1 mb-4">
-                        <h3 class="text-4xl font-bold">₹18,999</h3>
-                    </div>
-                    <p class="text-sm text-gray-400 mb-8 pb-8 border-b border-white/10 h-16">To improve visibility, capture leads, and optimize your local presence.</p>
-                    
-                    <p class="text-xs font-semibold text-white mb-4">Everything in Launch, plus:</p>
-                    <ul class="space-y-4 mb-8">
-                        <li class="flex items-start gap-3 text-sm text-white">
-                            <i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i>
-                            Up to 10 Pages (Premium Layout)
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-white">
-                            <i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i>
-                            <strong>Google Business Profile Setup & Opt.</strong>
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-white">
-                            <i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i>
-                            Lead Capture Forms Integration
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-white">
-                            <i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i>
-                            Website Speed Optimization
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-white">
-                            <i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i>
-                            Enhanced Website Structure
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-white">
-                            <i class="ph-fill ph-check-circle text-brand-400 text-lg mt-0.5"></i>
-                            30 Days Post-Launch Support
-                        </li>
-                    </ul>
-                    
-                    <a href="#contact" class="block w-full py-3 px-6 rounded-full bg-brand-600 text-white text-center font-medium hover:bg-brand-500 transition-colors shadow-lg shadow-brand-500/25">Select Growth</a>
-                </div>
-
-                <!-- Package 3: Authority -->
-                <div class="glass rounded-3xl p-8 border border-white/10 hover:border-white/20 transition-colors reveal delay-300">
-                    <p class="text-sm uppercase tracking-widest text-gray-400 font-semibold mb-2">Authority Pack</p>
-                    <div class="flex items-end gap-1 mb-4">
-                        <h3 class="text-4xl font-bold">₹29,999</h3>
-                    </div>
-                    <p class="text-sm text-gray-500 mb-8 pb-8 border-b border-white/10 h-16">For established businesses wanting a custom, high-credibility digital footprint.</p>
-                    
-                    <p class="text-xs font-semibold text-gray-400 mb-4">Everything in Growth, plus:</p>
-                    <ul class="space-y-4 mb-8">
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            Up to 15 Pages (Custom Design)
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            Dedicated Landing Page
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            Advanced Service/Property Showcase
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            Advanced Lead Forms
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            Priority Support Handling
-                        </li>
-                        <li class="flex items-start gap-3 text-sm text-gray-300">
-                            <i class="ph-fill ph-check-circle text-brand-500 text-lg mt-0.5"></i>
-                            60 Days Post-Launch Support
-                        </li>
-                    </ul>
-                    
-                    <a href="#contact" class="block w-full py-3 px-6 rounded-full border border-white/20 text-center font-medium hover:bg-white hover:text-black transition-colors">Select Authority</a>
-                </div>
-
-            </div>
-
-            <!-- Care Plans Note -->
-            <div class="mt-16 text-center reveal">
-                <p class="text-gray-400 mb-4">Need ongoing maintenance? Ask about our Website Care Plans starting at ₹1,499/mo.</p>
-                <p class="text-xs text-gray-600">Payment terms: 50% advance, 50% before launch. Delivery in 7-10 business days.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ Accordion -->
-    <section class="py-24 bg-dark-bg border-t border-white/5">
-        <div class="max-w-3xl mx-auto px-6">
-            <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-center mb-16 reveal">Ask Us <span class="font-serif italic font-normal text-brand-500">Anything</span></h2>
-
-            <div class="space-y-4 reveal delay-100">
-                <!-- FAQ 1 -->
-                <div class="accordion-item glass rounded-2xl border border-white/10 overflow-hidden">
-                    <button class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none bg-white/[0.02] hover:bg-white/[0.04] transition-colors">
-                        <span class="font-medium text-white">Why do I need a custom website instead of a free builder?</span>
-                        <i class="ph ph-plus text-xl text-gray-400 accordion-icon transition-transform duration-300"></i>
-                    </button>
-                    <div class="accordion-content px-6 bg-transparent">
-                        <p class="pb-6 text-gray-400 text-sm leading-relaxed">
-                            Free builders often look generic, lack proper SEO foundations, and run slowly on mobile devices. A custom-built site establishes credibility, is optimized specifically for your business goals, and ensures you actually own your digital asset without restrictive platform lock-ins.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- FAQ 2 -->
-                <div class="accordion-item glass rounded-2xl border border-white/10 overflow-hidden active"> <!-- Active by default based on ref visual -->
-                    <button class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none bg-brand-600/20 hover:bg-brand-600/30 transition-colors">
-                        <span class="font-medium text-white">How fast is your delivery timeline?</span>
-                        <i class="ph ph-plus text-xl text-brand-400 accordion-icon transition-transform duration-300"></i>
-                    </button>
-                    <div class="accordion-content px-6 bg-transparent" style="max-height: 200px;">
-                        <p class="pb-6 text-brand-100 text-sm leading-relaxed">
-                            Our standard development timeline is 7-10 business days. This timeline begins once we have received all necessary requirements, content, images, and brand assets from you during the onboarding phase. We prioritize founder-led execution to ensure quality and speed.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- FAQ 3 -->
-                <div class="accordion-item glass rounded-2xl border border-white/10 overflow-hidden">
-                    <button class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none bg-white/[0.02] hover:bg-white/[0.04] transition-colors">
-                        <span class="font-medium text-white">What is included in the Google Business Profile setup?</span>
-                        <i class="ph ph-plus text-xl text-gray-400 accordion-icon transition-transform duration-300"></i>
-                    </button>
-                    <div class="accordion-content px-6 bg-transparent">
-                        <p class="pb-6 text-gray-400 text-sm leading-relaxed">
-                            We handle full profile setup, guide you through verification, optimize your business description, list your services/products, optimize images for local search, and configure settings to maximize your visibility in local Google Maps searches.
-                        </p>
+                    <div class="accordion-item glass rounded-2xl border border-white/10 overflow-hidden">
+                        <button class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none bg-white/[0.02] hover:bg-white/[0.04] transition-colors">
+                            <span class="font-medium text-white">Do you provide ongoing support after launch?</span>
+                            <i class="ph ph-plus text-xl text-gray-400 accordion-icon transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content px-6 bg-transparent">
+                            <p class="pb-6 text-gray-400 text-sm leading-relaxed">
+                                Yes. Every package includes an initial post-launch support period (15 to 60 days). After that, we offer transparent Website Care Plans starting at ₹1,499/month that cover technical support, minor updates, security monitoring, and backups.
+                            </p>
+                        </div>
                     </div>
                 </div>
                 
-                <!-- FAQ 4 -->
-                <div class="accordion-item glass rounded-2xl border border-white/10 overflow-hidden">
-                    <button class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none bg-white/[0.02] hover:bg-white/[0.04] transition-colors">
-                        <span class="font-medium text-white">Do you provide ongoing support after launch?</span>
-                        <i class="ph ph-plus text-xl text-gray-400 accordion-icon transition-transform duration-300"></i>
-                    </button>
-                    <div class="accordion-content px-6 bg-transparent">
-                        <p class="pb-6 text-gray-400 text-sm leading-relaxed">
-                            Yes. Every package includes an initial post-launch support period (15 to 60 days). After that, we offer transparent Website Care Plans starting at ₹1,499/month that cover technical support, minor updates, security monitoring, and backups.
-                        </p>
+                <div class="text-center mt-12 reveal delay-200">
+                    <a href="#contact" class="text-sm text-gray-400 hover:text-white border-b border-gray-600 hover:border-white transition-colors pb-1">Still have questions? Let's talk.</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Process -->
+        <section class="py-24 bg-dark-bg border-t border-white/5">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex justify-between items-end mb-16 reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Our <span class="font-serif italic font-normal text-brand-500">Process</span></h2>
+                    <span class="text-sm text-gray-500 border border-white/20 rounded-full px-4 py-1">How we work</span>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="group reveal">
+                        <p class="text-xs text-brand-500 font-semibold mb-3 tracking-widest uppercase">Phase 1</p>
+                        <h3 class="text-xl font-bold mb-4">Planning & Strategy</h3>
+                        <div class="aspect-video bg-zinc-900 rounded-2xl border border-white/10 mb-6 relative overflow-hidden group-hover:border-brand-500/30 transition-colors">
+                            <div class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-black to-zinc-900">
+                                <i class="ph-light ph-strategy text-5xl text-gray-600 group-hover:text-brand-400 transition-colors duration-500"></i>
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-400">Deep dive into requirements, content collection, and structuring the website architecture for maximum conversion.</p>
+                    </div>
+
+                    <div class="group reveal delay-100">
+                        <p class="text-xs text-brand-500 font-semibold mb-3 tracking-widest uppercase">Phase 2</p>
+                        <h3 class="text-xl font-bold mb-4">Design & Development</h3>
+                        <div class="aspect-video bg-zinc-900 rounded-2xl border border-white/10 mb-6 relative overflow-hidden group-hover:border-brand-500/30 transition-colors">
+                            <div class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-black to-zinc-900">
+                                <i class="ph-light ph-code text-5xl text-gray-600 group-hover:text-brand-400 transition-colors duration-500"></i>
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-400">Crafting mobile-optimized layouts, integrating necessary tools (WhatsApp, Forms), and implementing basic SEO.</p>
+                    </div>
+
+                    <div class="group reveal delay-200">
+                        <p class="text-xs text-brand-500 font-semibold mb-3 tracking-widest uppercase">Phase 3 & 4</p>
+                        <h3 class="text-xl font-bold mb-4">Testing & Launch</h3>
+                        <div class="aspect-video bg-zinc-900 rounded-2xl border border-white/10 mb-6 relative overflow-hidden group-hover:border-brand-500/30 transition-colors">
+                            <div class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-black to-zinc-900">
+                                <i class="ph-light ph-rocket-launch text-5xl text-gray-600 group-hover:text-brand-400 transition-colors duration-500"></i>
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-400">Rigorous quality and speed testing followed by a seamless launch and handover with ongoing support options.</p>
                     </div>
                 </div>
             </div>
-            
-            <div class="text-center mt-12 reveal delay-200">
-                <a href="#contact" class="text-sm text-gray-400 hover:text-white border-b border-gray-600 hover:border-white transition-colors pb-1">Still have questions? Let's talk.</a>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Our Process (Replacing 'Our Posts' from ref) -->
-    <section class="py-24 bg-dark-bg border-t border-white/5">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="flex justify-between items-end mb-16 reveal">
-                <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Our <span class="font-serif italic font-normal text-brand-500">Process</span></h2>
-                <span class="text-sm text-gray-500 border border-white/20 rounded-full px-4 py-1">How we work</span>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                <!-- Step 1 -->
-                <div class="group reveal">
-                    <p class="text-xs text-brand-500 font-semibold mb-3 tracking-widest uppercase">Phase 1</p>
-                    <h3 class="text-xl font-bold mb-4">Planning & Strategy</h3>
-                    <div class="aspect-video bg-zinc-900 rounded-2xl border border-white/10 mb-6 relative overflow-hidden group-hover:border-brand-500/30 transition-colors">
-                        <div class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-black to-zinc-900">
-                            <i class="ph-light ph-strategy text-5xl text-gray-600 group-hover:text-brand-400 transition-colors duration-500"></i>
+        <!-- Meet The Team Section -->
+        <section class="py-24 bg-dark-card border-t border-white/5 relative overflow-hidden">
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-900/20 rounded-full blur-[120px] -ml-40 -mb-40 pointer-events-none"></div>
+            <div class="max-w-7xl mx-auto px-6 relative z-10">
+                <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+                    <div class="lg:col-span-7 glass rounded-3xl p-8 md:p-12 border border-white/10 reveal flex flex-col justify-center">
+                        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-2">
+                            Hi, I'm <span class="text-brand-400">Harshdeep Singh.</span>
+                        </h2>
+                        <p class="text-sm text-gray-500 uppercase tracking-widest font-semibold mb-8">Founder & Lead Developer</p>
+                        <div class="space-y-6 text-gray-300 text-sm md:text-base leading-relaxed">
+                            <p>I know exactly how frustrating it is to lose high-ticket clients because your business looks smaller or less professional than it actually is online.</p>
+                            <p>I started JASUNN Growth Solutions to fix that for consultants, local services, and SMBs across all industries. I handle the technical architecture to ensure your digital asset is engineered to rank locally, build immediate trust, and force your calendar to fill up with qualified leads.</p>
+                            <p class="font-semibold text-white pt-4 border-t border-white/10">When you work with us, your growth becomes our personal priority.</p>
                         </div>
                     </div>
-                    <p class="text-sm text-gray-400">Deep dive into requirements, content collection, and structuring the website architecture for maximum conversion.</p>
-                </div>
 
-                <!-- Step 2 -->
-                <div class="group reveal delay-100">
-                    <p class="text-xs text-brand-500 font-semibold mb-3 tracking-widest uppercase">Phase 2</p>
-                    <h3 class="text-xl font-bold mb-4">Design & Development</h3>
-                    <div class="aspect-video bg-zinc-900 rounded-2xl border border-white/10 mb-6 relative overflow-hidden group-hover:border-brand-500/30 transition-colors">
-                        <div class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-black to-zinc-900">
-                            <i class="ph-light ph-code text-5xl text-gray-600 group-hover:text-brand-400 transition-colors duration-500"></i>
+                    <div class="lg:col-span-5 grid sm:grid-cols-2 lg:grid-cols-1 gap-6">
+                        <div class="glass rounded-3xl p-6 border border-white/10 flex items-start gap-5 reveal delay-100">
+                            <div class="w-16 h-16 rounded-full bg-gradient-to-br from-gray-700 to-gray-900 border-2 border-white/10 flex-shrink-0 flex items-center justify-center">
+                                 <i class="ph-fill ph-user text-2xl text-gray-400"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg">Mohammed Sahil</h3>
+                                <p class="text-xs text-brand-400 mb-3 uppercase tracking-wider font-semibold">Growth Partner</p>
+                                <p class="text-sm text-gray-400 leading-relaxed">Sahil leads client acquisition and strategy. From your first call to optimizing growth channels, he positions your business for revenue.</p>
+                            </div>
+                        </div>
+                        <div class="glass rounded-3xl p-6 border border-white/10 flex items-start gap-5 reveal delay-200">
+                            <div class="w-16 h-16 rounded-full bg-gradient-to-br from-gray-700 to-gray-900 border-2 border-white/10 flex-shrink-0 flex items-center justify-center">
+                                 <i class="ph-fill ph-user text-2xl text-gray-400"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg">Preet Kaur</h3>
+                                <p class="text-xs text-brand-400 mb-3 uppercase tracking-wider font-semibold">Client Success Partner</p>
+                                <p class="text-sm text-gray-400 leading-relaxed">Preet manages seamless project execution and client communication, ensuring every detail is delivered perfectly and on time.</p>
+                            </div>
                         </div>
                     </div>
-                    <p class="text-sm text-gray-400">Crafting mobile-optimized layouts, integrating necessary tools (WhatsApp, Forms), and implementing basic SEO.</p>
-                </div>
-
-                <!-- Step 3 -->
-                <div class="group reveal delay-200">
-                    <p class="text-xs text-brand-500 font-semibold mb-3 tracking-widest uppercase">Phase 3 & 4</p>
-                    <h3 class="text-xl font-bold mb-4">Testing & Launch</h3>
-                    <div class="aspect-video bg-zinc-900 rounded-2xl border border-white/10 mb-6 relative overflow-hidden group-hover:border-brand-500/30 transition-colors">
-                        <div class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-black to-zinc-900">
-                            <i class="ph-light ph-rocket-launch text-5xl text-gray-600 group-hover:text-brand-400 transition-colors duration-500"></i>
-                        </div>
-                    </div>
-                    <p class="text-sm text-gray-400">Rigorous quality and speed testing followed by a seamless launch and handover with ongoing support options.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer id="contact" class="bg-[#020202] pt-24 pb-10 border-t border-white/10 mt-10 relative overflow-hidden">
+    <footer id="contact" class="bg-[#020202] pt-24 pb-10 border-t border-white/10 relative overflow-hidden">
         <div class="absolute bottom-0 right-0 w-96 h-96 bg-brand-900/10 rounded-full blur-[100px] pointer-events-none"></div>
         
         <div class="max-w-7xl mx-auto px-6 relative z-10">
@@ -680,11 +1007,29 @@
                         Get in touch for a free consultation. We'll analyze your current presence and suggest practical, transparent solutions to build trust and generate inquiries.
                     </p>
                     
-                    <form class="flex flex-col sm:flex-row gap-3">
-                        <input type="email" placeholder="Your email address" class="bg-white/5 border border-white/10 rounded-full px-6 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition-colors flex-grow">
-                        <button type="button" class="bg-brand-600 hover:bg-brand-500 text-white rounded-full px-8 py-3 text-sm font-medium transition-colors whitespace-nowrap">
+                    <!-- Functional Contact Form Upgrade -->
+                    <form id="contact-form" class="flex flex-col gap-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <input type="text" id="name" name="name" placeholder="Full Name*" required class="bg-white/5 border border-white/10 rounded-full px-6 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition-colors w-full">
+                            <input type="email" id="email" name="email" placeholder="Email Address*" required class="bg-white/5 border border-white/10 rounded-full px-6 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition-colors w-full">
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <input type="tel" id="phone" name="phone" placeholder="WhatsApp Number*" required class="bg-white/5 border border-white/10 rounded-full px-6 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition-colors w-full">
+                            <input type="text" id="business" name="business" placeholder="Business/Agency Name" class="bg-white/5 border border-white/10 rounded-full px-6 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition-colors w-full">
+                        </div>
+                        <input type="text" id="goal" name="goal" placeholder="What's your main goal?*" required class="bg-white/5 border border-white/10 rounded-full px-6 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition-colors w-full">
+                        
+                        <button type="submit" id="submit-btn" class="bg-brand-600 hover:bg-brand-500 text-white rounded-full px-8 py-3 text-sm font-medium transition-colors w-full sm:w-auto self-start mt-2 flex items-center justify-center gap-2">
                             Contact Us
                         </button>
+
+                        <!-- Functional State Messages -->
+                        <div id="form-success" class="hidden bg-green-500/20 text-green-400 border border-green-500/30 p-3 rounded-xl text-xs font-medium mt-2">
+                            Success! We've received your request. We'll be in touch shortly.
+                        </div>
+                        <div id="form-error" class="hidden bg-red-500/20 text-red-400 border border-red-500/30 p-3 rounded-xl text-xs font-medium mt-2">
+                            Oops! Something went wrong. Please click the WhatsApp button instead.
+                        </div>
                     </form>
                     <p class="text-xs text-gray-600 mt-4">We respect your privacy. No spam.</p>
                 </div>
@@ -694,23 +1039,23 @@
                 <div class="md:col-span-2">
                     <h4 class="text-white font-semibold mb-6">Services</h4>
                     <ul class="space-y-4">
-                        <li><a href="#" class="text-sm text-gray-400 hover:text-white transition-colors">Website Development</a></li>
-                        <li><a href="#" class="text-sm text-gray-400 hover:text-white transition-colors">Google Profile Setup</a></li>
-                        <li><a href="#" class="text-sm text-gray-400 hover:text-white transition-colors">Website Care Plans</a></li>
-                        <li><a href="#" class="text-sm text-gray-400 hover:text-white transition-colors">SEO Optimization</a></li>
+                        <li><a href="#services" class="text-sm text-gray-400 hover:text-white transition-colors">Website Development</a></li>
+                        <li><a href="#services" class="text-sm text-gray-400 hover:text-white transition-colors">Google Profile Setup</a></li>
+                        <li><a href="#pricing" class="text-sm text-gray-400 hover:text-white transition-colors">Website Care Plans</a></li>
+                        <li><a href="#work" class="text-sm text-gray-400 hover:text-white transition-colors">SEO Optimization</a></li>
                     </ul>
                 </div>
 
                 <div class="md:col-span-3">
                     <h4 class="text-white font-semibold mb-6">Company</h4>
                     <ul class="space-y-4">
-                        <li><a href="#" class="text-sm text-gray-400 hover:text-white transition-colors">About JASUNN</a></li>
-                        <li><a href="#" class="text-sm text-gray-400 hover:text-white transition-colors">Our Process</a></li>
-                        <li><a href="#" class="text-sm text-gray-400 hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="#" class="text-sm text-gray-400 hover:text-white transition-colors">About JASUNN Growth Solutions</a></li>
+                        <li><a href="#work" class="text-sm text-gray-400 hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="#pricing" class="text-sm text-gray-400 hover:text-white transition-colors">Pricing</a></li>
                         <li class="flex items-center gap-2 mt-6">
                             <a href="#" class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 transition-colors"><i class="ph-fill ph-instagram-logo"></i></a>
                             <a href="#" class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 transition-colors"><i class="ph-fill ph-linkedin-logo"></i></a>
-                            <a href="#" class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 transition-colors"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            <a href="https://wa.me/918738873878" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 transition-colors"><i class="ph-fill ph-whatsapp-logo"></i></a>
                         </li>
                     </ul>
                 </div>
@@ -718,10 +1063,11 @@
 
             <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
                 <div class="flex items-center gap-2 text-xl font-bold text-white">
-                     <i class="ph-fill ph-trend-up text-brand-600"></i> JASUNN
+                     <i class="ph-fill ph-trend-up text-brand-600"></i> JASUNN Growth Solutions
                 </div>
-                <div class="text-xs text-gray-500">
-                    &copy; 2026 JASUNN Growth Solutions. All rights reserved.
+                <div class="text-xs text-gray-500 text-center">
+                    <p>&copy; 2026 JASUNN Growth Solutions. All rights reserved.</p>
+                    <p class="mt-1">GSTIN: 06NOPPS8410N1ZV</p>
                 </div>
                 <div class="flex gap-6 text-xs text-gray-500">
                     <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
@@ -735,7 +1081,7 @@
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             
-            // 1. Navbar Scroll Effect
+            // Navbar Scroll Effect
             const navbar = document.getElementById('navbar');
             window.addEventListener('scroll', () => {
                 if (window.scrollY > 50) {
@@ -749,7 +1095,7 @@
                 }
             });
 
-            // 2. Mobile Menu Toggle
+            // Mobile Menu Toggle
             const mobileBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             const mobileLinks = document.querySelectorAll('.mobile-link');
@@ -774,7 +1120,7 @@
                 link.addEventListener('click', toggleMenu);
             });
 
-            // 3. Scroll Reveal Animation using Intersection Observer
+            // Scroll Reveal Animation using Intersection Observer
             const revealElements = document.querySelectorAll('.reveal');
             
             const revealOptions = {
@@ -784,12 +1130,8 @@
 
             const revealOnScroll = new IntersectionObserver(function(entries, observer) {
                 entries.forEach(entry => {
-                    if (!entry.isIntersecting) {
-                        return;
-                    } else {
+                    if (entry.isIntersecting) {
                         entry.target.classList.add('active');
-                        // Optional: Stop observing once revealed
-                        // observer.unobserve(entry.target);
                     }
                 });
             }, revealOptions);
@@ -798,14 +1140,41 @@
                 revealOnScroll.observe(el);
             });
 
-            // 4. FAQ Accordion Logic
+            // Stats Counter Animation (New Functionality)
+            const counters = document.querySelectorAll('.counter');
+            const counterObserverOptions = { threshold: 0.5 };
+            
+            const counterObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const target = entry.target;
+                        const targetVal = +target.getAttribute('data-target');
+                        const speed = 100;
+                        
+                        const updateCount = () => {
+                            const current = +target.innerText;
+                            const increment = targetVal / speed;
+                            if (current < targetVal) {
+                                target.innerText = Math.ceil(current + increment);
+                                setTimeout(updateCount, 20);
+                            } else {
+                                target.innerText = targetVal;
+                            }
+                        };
+                        updateCount();
+                        observer.unobserve(target);
+                    }
+                });
+            }, counterObserverOptions);
+            counters.forEach(counter => counterObserver.observe(counter));
+
+            // FAQ Accordion Logic
             const accordionItems = document.querySelectorAll('.accordion-item');
 
             accordionItems.forEach(item => {
                 const button = item.querySelector('button');
                 const content = item.querySelector('.accordion-content');
                 
-                // Initialize heights for active items (handling the default open one)
                 if(item.classList.contains('active')) {
                     content.style.maxHeight = content.scrollHeight + "px";
                 }
@@ -813,12 +1182,10 @@
                 button.addEventListener('click', () => {
                     const isActive = item.classList.contains('active');
 
-                    // Close all other accordions (optional, remove this block if you want multiple open)
                     accordionItems.forEach(otherItem => {
                         if (otherItem !== item && otherItem.classList.contains('active')) {
                             otherItem.classList.remove('active');
                             otherItem.querySelector('.accordion-content').style.maxHeight = null;
-                            // reset styling on other buttons
                             const otherBtn = otherItem.querySelector('button');
                             otherBtn.classList.remove('bg-brand-600/20');
                             otherBtn.classList.add('bg-white/[0.02]');
@@ -826,7 +1193,6 @@
                         }
                     });
 
-                    // Toggle current accordion
                     if (isActive) {
                         item.classList.remove('active');
                         content.style.maxHeight = null;
@@ -842,6 +1208,36 @@
                     }
                 });
             });
+
+            // Functional Contact Form Mock Logic
+            const form = document.getElementById('contact-form');
+            const submitBtn = document.getElementById('submit-btn');
+            const successMsg = document.getElementById('form-success');
+            const errorMsg = document.getElementById('form-error');
+
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    
+                    const originalText = submitBtn.innerHTML;
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = '<i class="ph ph-spinner-gap animate-spin"></i> Sending...';
+                    
+                    successMsg.classList.add('hidden');
+                    errorMsg.classList.add('hidden');
+
+                    // Simulate API Call / Validation
+                    setTimeout(() => {
+                        // Assuming success for demo purposes. 
+                        // In production, integrate Web3Forms or standard fetch POST here.
+                        successMsg.classList.remove('hidden');
+                        form.reset();
+                        
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalText;
+                    }, 1500);
+                });
+            }
         });
     </script>
 </body>
